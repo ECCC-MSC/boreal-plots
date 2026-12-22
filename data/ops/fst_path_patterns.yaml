@@ -1,0 +1,2213 @@
+caldas_hrdps_national_20260317:
+  comment: "unique_parquets=12 checkpoint_files=300"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}  # n=150"
+    - "{YYYYMMDDZZ}_{HHH}  # n=100"
+    - "{YYYYMMDDZZ}_{HHH}_{HHH2}_scr_lvl  # n=50"
+  specifications_by_file_group:
+    n1c_gridpt_analysis:
+      paths:
+        - "caldas_hrdps_national_20260317/n1c/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+        - "caldas_hrdps_national_20260317/n1c/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{HHH2}_scr_lvl  # n=25"
+      samples: ['2026080100_000_003', '2026080100_000_010_scr_lvl']
+    n2c_gridpt_analysis:
+      paths:
+        - "caldas_hrdps_national_20260317/n2c/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{HHH2}_scr_lvl  # n=25"
+        - "caldas_hrdps_national_20260317/n2c/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+      samples: ['2026073118_000_024_scr_lvl', '2026073118_000_002_scr_lvl']
+    n1c_gridpt_analysis_increments:
+      paths:
+        - "caldas_hrdps_national_20260317/n1c/gridpt/analysis/increments/{YYYYMMDDZZ}_{HHH}  # n=25"
+      samples: ['2026080100_010', '2026080100_019']
+    n1c_gridpt_capa_analyse:
+      paths:
+        - "caldas_hrdps_national_20260317/n1c/gridpt/capa/analyse/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+      samples: ['2026080100_000_003', '2026080100_000_022']
+    n1c_gridpt_trial:
+      paths:
+        - "caldas_hrdps_national_20260317/n1c/gridpt/trial/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+      samples: ['2026073121_003_023', '2026073121_003_015']
+    n2c_gridpt_analysis_increments:
+      paths:
+        - "caldas_hrdps_national_20260317/n2c/gridpt/analysis/increments/{YYYYMMDDZZ}_{HHH}  # n=25"
+      samples: ['2026073118_022', '2026073118_018']
+    n2c_gridpt_capa_analyse:
+      paths:
+        - "caldas_hrdps_national_20260317/n2c/gridpt/capa/analyse/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+      samples: ['2026073118_000_021', '2026073118_000_000']
+    n2c_gridpt_trial:
+      paths:
+        - "caldas_hrdps_national_20260317/n2c/gridpt/trial/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+      samples: ['2026073115_003_013', '2026073115_003_016']
+    n1c_gridpt_analysis_innovations:
+      paths:
+        - "caldas_hrdps_national_20260317/n1c/gridpt/analysis/innovations/{YYYYMMDDZZ}_{HHH}  # n=24"
+      samples: ['2026080100_010', '2026080100_019']
+    n2c_gridpt_analysis_innovations:
+      paths:
+        - "caldas_hrdps_national_20260317/n2c/gridpt/analysis/innovations/{YYYYMMDDZZ}_{HHH}  # n=24"
+      samples: ['2026073118_022', '2026073118_018']
+    n1c_gridpt_analysis_diag:
+      paths:
+        - "caldas_hrdps_national_20260317/n1c/gridpt/analysis/diag/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    n2c_gridpt_analysis_diag:
+      paths:
+        - "caldas_hrdps_national_20260317/n2c/gridpt/analysis/diag/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+cansips_20260317:
+  comment: "unique_parquets=0 checkpoint_files=0"
+  patterns_summary:
+  specifications_by_file_group:
+    # empty / no checkpoint
+caps_20260317:
+  comment: "unique_parquets=11 checkpoint_files=633"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=440"
+    - "{YYYYMMDDZZ}_{HHH}_extra  # n=49"
+    - "{YYYYMMDDZZ}_{HHH}_3D_RLatLon0.03  # n=48"
+    - "{YYYYMMDDZZ}_{HHH}_2D_RLatLon0.03  # n=48"
+    - "{YYYYMMDDZZ}_{HHH}_pcpn_model  # n=48"
+  specifications_by_file_group:
+    gridpt_prog_eta:
+      paths:
+        - "caps_20260317/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}_extra  # n=49"
+        - "caps_20260317/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_030_extra', '2026073112_002_extra']
+    gridpt_usr_prog_diag:
+      paths:
+        - "caps_20260317/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=49"
+        - "caps_20260317/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}_pcpn_model  # n=48"
+      samples: ['2026073112_035_pcpn_model', '2026073112_047']
+    gridpt_usr_prog_ocn:
+      paths:
+        - "caps_20260317/gridpt.usr/prog/ocn/{YYYYMMDDZZ}_{HHH}_3D_RLatLon0.03  # n=48"
+        - "caps_20260317/gridpt.usr/prog/ocn/{YYYYMMDDZZ}_{HHH}_2D_RLatLon0.03  # n=48"
+      samples: ['2026073112_036_3D_RLatLon0.03', '2026073112_045_2D_RLatLon0.03']
+    gridpt_prog_cycle:
+      paths:
+        - "caps_20260317/gridpt/prog/cycle/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_prog_free:
+      paths:
+        - "caps_20260317/gridpt/prog/free/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_prog_model:
+      paths:
+        - "caps_20260317/gridpt/prog/model/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_prog_ocn:
+      paths:
+        - "caps_20260317/gridpt/prog/ocn/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_prog_pres:
+      paths:
+        - "caps_20260317/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_usr_prog_sampling:
+      paths:
+        - "caps_20260317/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=48"
+      samples: ['2026073112_047', '2026073112_007']
+    wxelements:
+      paths:
+        - "caps_20260317/wxelements/{YYYYMMDDZZ}_{HHH}  # n=48"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_anal_hyb:
+      paths:
+        - "caps_20260317/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073112_000']
+ciops_east_20260317:
+  comment: "unique_parquets=6 checkpoint_files=153"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=52"
+    - "{YYYYMMDDZZ}_{HHH}_3D_latlon  # n=49"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon  # n=49"
+    - "{YYYYMMDDZZ}_{HHH}_ERR_GL  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_ERR_GE  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_ERR_TM  # n=1"
+  specifications_by_file_group:
+    forecast_gridpt_usr_prog_ciops:
+      paths:
+        - "ciops_east_20260317/forecast/gridpt.usr/prog/ciops/{YYYYMMDDZZ}_{HHH}_3D_latlon  # n=49"
+        - "ciops_east_20260317/forecast/gridpt.usr/prog/ciops/{YYYYMMDDZZ}_{HHH}_2D_latlon  # n=49"
+      samples: ['2026073118_048_3D_latlon', '2026073118_035_2D_latlon']
+    forecast_gridpt_prog_ciops:
+      paths:
+        - "ciops_east_20260317/forecast/gridpt/prog/ciops/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073118_040', '2026073118_022']
+    pseudo_anal_depot_pa_monitor_stats_PA_minus_cmca:
+      paths:
+        - "ciops_east_20260317/pseudo_anal/depot/pa_monitor/stats/PA_minus_cmca/{YYYYMMDDZZ}_{HHH}_ERR_GL  # n=1"
+        - "ciops_east_20260317/pseudo_anal/depot/pa_monitor/stats/PA_minus_cmca/{YYYYMMDDZZ}_{HHH}_ERR_GE  # n=1"
+        - "ciops_east_20260317/pseudo_anal/depot/pa_monitor/stats/PA_minus_cmca/{YYYYMMDDZZ}_{HHH}_ERR_TM  # n=1"
+      samples: ['2026073100_000_ERR_GL', '2026073100_000_ERR_GE']
+    pseudo_anal_depot_pa_monitor_PA:
+      paths:
+        - "ciops_east_20260317/pseudo_anal/depot/pa_monitor/PA/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+    pseudo_anal_depot_pa_monitor_cmca:
+      paths:
+        - "ciops_east_20260317/pseudo_anal/depot/pa_monitor/cmca/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+    pseudo_anal_gridpt_anal_ciops:
+      paths:
+        - "ciops_east_20260317/pseudo_anal/gridpt/anal/ciops/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+ciops_west_20260317:
+  comment: "unique_parquets=6 checkpoint_files=296"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=100"
+    - "{YYYYMMDDZZ}_{HHH}_3D_latlon  # n=98"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon  # n=98"
+  specifications_by_file_group:
+    forecast_gridpt_usr_prog_ciops:
+      paths:
+        - "ciops_west_20260317/forecast/gridpt.usr/prog/ciops/{YYYYMMDDZZ}_{HHH}_3D_latlon  # n=49"
+        - "ciops_west_20260317/forecast/gridpt.usr/prog/ciops/{YYYYMMDDZZ}_{HHH}_2D_latlon  # n=49"
+      samples: ['2026073118_048_3D_latlon', '2026073118_035_2D_latlon']
+    forecast_gridpt_usr_prog_salish:
+      paths:
+        - "ciops_west_20260317/forecast/gridpt.usr/prog/salish/{YYYYMMDDZZ}_{HHH}_3D_latlon  # n=49"
+        - "ciops_west_20260317/forecast/gridpt.usr/prog/salish/{YYYYMMDDZZ}_{HHH}_2D_latlon  # n=49"
+      samples: ['2026073118_048_3D_latlon', '2026073118_035_2D_latlon']
+    forecast_gridpt_prog_ciops:
+      paths:
+        - "ciops_west_20260317/forecast/gridpt/prog/ciops/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073118_040', '2026073118_022']
+    forecast_gridpt_prog_salish:
+      paths:
+        - "ciops_west_20260317/forecast/gridpt/prog/salish/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073118_040', '2026073118_022']
+    pseudo_anal_gridpt_anal_ciops:
+      paths:
+        - "ciops_west_20260317/pseudo_anal/gridpt/anal/ciops/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+    pseudo_anal_gridpt_anal_salish:
+      paths:
+        - "ciops_west_20260317/pseudo_anal/gridpt/anal/salish/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+gdps_20260317:
+  comment: "unique_parquets=54 checkpoint_files=3021"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=2208"
+    - "{YYYYMMDDZZ}_{HHH}_extra  # n=326"
+    - "{YYYYMMDDZZ}_{HHH}_wxelements  # n=188"
+    - "{YYYYMMDDZZ}_{HHH}_2D_rotlatlon0.09  # n=80"
+    - "{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=80"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=80"
+    - "{YYYYMMDDZZ}_{HHH}_iau  # n=17"
+    - "{YYYYMMDDZZ}_{HHH}_tmp  # n=17"
+    - "{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=10"
+    - "{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=10"
+    - "{YYYYMMDDZZ}_{HHH}_nosfc  # n=3"
+    - "{YYYYMMDDZZ}_{HHH}_inc  # n=2"
+  specifications_by_file_group:
+    g1_gridpt_usr_prog_eta:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=241"
+        - "gdps_20260317/g1/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}_extra  # n=241"
+      samples: ['2026052600_109', '2026052600_197_extra']
+    g1_gridpt_usr_prog_diag:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=165"
+        - "gdps_20260317/g1/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}_wxelements  # n=104"
+      samples: ['2026052600_109', '2026052600_078_wxelements']
+    g1_gridpt_usr_prog_oce:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_rotlatlon0.09  # n=80"
+        - "gdps_20260317/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=80"
+        - "gdps_20260317/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=80"
+        - "gdps_20260317/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=10"
+        - "gdps_20260317/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=10"
+      samples: ['2026052600_159_2D_rotlatlon0.09', '2026052600_177_2D_ps5km60N']
+    g1_gridpt_prog_hyb:
+      paths:
+        - "gdps_20260317/g1/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=241"
+      samples: ['2026052600_109', '2026052600_175']
+    g0_gridpt_usr_prog_eta:
+      paths:
+        - "gdps_20260317/g0/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=85"
+        - "gdps_20260317/g0/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}_extra  # n=85"
+      samples: ['2026052606_074', '2026052606_028_extra']
+    g0_gridpt_usr_prog_diag:
+      paths:
+        - "gdps_20260317/g0/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=85"
+        - "gdps_20260317/g0/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}_wxelements  # n=84"
+      samples: ['2026052606_074', '2026052606_059_wxelements']
+    g1_gridpt_prog_diag:
+      paths:
+        - "gdps_20260317/g1/gridpt/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=164"
+      samples: ['2026052600_109', '2026052600_162']
+    g1_gridpt_usr_prog_pres:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=137"
+      samples: ['2026052600_162', '2026052600_047']
+    g1_gridpt_prog_pres:
+      paths:
+        - "gdps_20260317/g1/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=137"
+      samples: ['2026052600_162', '2026052600_047']
+    g1_gridpt_usr_prog_sampling:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=104"
+      samples: ['2026052600_047', '2026052600_036']
+    g1_wxelements:
+      paths:
+        - "gdps_20260317/g1/wxelements/{YYYYMMDDZZ}_{HHH}  # n=104"
+      samples: ['2026052600_047', '2026052600_036']
+    g0_gridpt_usr_prog_astro:
+      paths:
+        - "gdps_20260317/g0/gridpt.usr/prog/astro/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026052606_074', '2026052606_073']
+    g0_gridpt_usr_prog_pres:
+      paths:
+        - "gdps_20260317/g0/gridpt.usr/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026052606_074', '2026052606_073']
+    g0_gridpt_prog_eta:
+      paths:
+        - "gdps_20260317/g0/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026052606_074', '2026052606_073']
+    g0_gridpt_prog_hyb:
+      paths:
+        - "gdps_20260317/g0/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026052606_074', '2026052606_073']
+    g0_gridpt_prog_pres:
+      paths:
+        - "gdps_20260317/g0/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026052606_074', '2026052606_073']
+    g0_gridpt_usr_prog_sampling:
+      paths:
+        - "gdps_20260317/g0/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=84"
+      samples: ['2026052606_074', '2026052606_073']
+    g0_wxelements:
+      paths:
+        - "gdps_20260317/g0/wxelements/{YYYYMMDDZZ}_{HHH}  # n=84"
+      samples: ['2026052606_074', '2026052606_073']
+    g1_gridpt_prog_oce:
+      paths:
+        - "gdps_20260317/g1/gridpt/prog/oce/{YYYYMMDDZZ}_{HHH}  # n=81"
+      samples: ['2026052600_162', '2026052600_036']
+    g0_gridpt_prog_asep_aiv:
+      paths:
+        - "gdps_20260317/g0/gridpt/prog/asep/aiv/{YYYYMMDDZZ}_{HHH}_tmp  # n=17"
+        - "gdps_20260317/g0/gridpt/prog/asep/aiv/{YYYYMMDDZZ}_{HHH}  # n=17"
+      samples: ['2026052600_048_tmp', '2026052600_036']
+    g0_cmot_stdf_g0_diag:
+      paths:
+        - "gdps_20260317/g0/cmot/stdf/g0/diag/{YYYYMMDDZZ}_{HHH}  # n=16"
+      samples: ['2026052606_001', '2026052606_004']
+    g1_gridpt_prog_std:
+      paths:
+        - "gdps_20260317/g1/gridpt/prog/std/{YYYYMMDDZZ}_{HHH}  # n=7"
+      samples: ['2026052600_120', '2026052600_144']
+    g0_gridpt_prog_hyb_iau:
+      paths:
+        - "gdps_20260317/g0/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026052606_002_iau', '2026052606_003_iau']
+    g0_gridpt_prog_pres_iau:
+      paths:
+        - "gdps_20260317/g0/gridpt/prog/pres/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026052606_002_iau', '2026052606_003_iau']
+    g1_gridpt_prog_hyb_iau:
+      paths:
+        - "gdps_20260317/g1/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026052600_003_iau', '2026052600_000_iau']
+    g1_gridpt_prog_pres_iau:
+      paths:
+        - "gdps_20260317/g1/gridpt/prog/pres/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026052600_003_iau', '2026052600_000_iau']
+    g0_gridpt_anal_hyb:
+      paths:
+        - "gdps_20260317/g0/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+        - "gdps_20260317/g0/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000_nosfc', '2026052606_000']
+    g1_gridpt_usr_anal_pres:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "gdps_20260317/g1/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}_inc  # n=1"
+      samples: ['2026052600_000', '2026052600_000_inc']
+    g1_gridpt_anal_hyb:
+      paths:
+        - "gdps_20260317/g1/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "gdps_20260317/g1/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+      samples: ['2026052600_000', '2026052600_000_nosfc']
+    g2_gridpt_usr_anal_pres:
+      paths:
+        - "gdps_20260317/g2/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "gdps_20260317/g2/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}_inc  # n=1"
+      samples: ['2026052600_000', '2026052600_000_inc']
+    g2_gridpt_usr_trial_eta:
+      paths:
+        - "gdps_20260317/g2/gridpt.usr/trial/eta/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026052600_000', '2026052600_006']
+    g2_gridpt_usr_trial_pres:
+      paths:
+        - "gdps_20260317/g2/gridpt.usr/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026052600_000', '2026052600_006']
+    g2_gridpt_anal_hyb:
+      paths:
+        - "gdps_20260317/g2/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "gdps_20260317/g2/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+      samples: ['2026052600_000', '2026052600_000_nosfc']
+    g2_gridpt_trial_hyb:
+      paths:
+        - "gdps_20260317/g2/gridpt/trial/hyb/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026052600_000', '2026052600_006']
+    g2_gridpt_trial_pres:
+      paths:
+        - "gdps_20260317/g2/gridpt/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026052600_000', '2026052600_006']
+    g0_gridpt_usr_anal_eta:
+      paths:
+        - "gdps_20260317/g0/gridpt.usr/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000']
+    g0_gridpt_usr_anal_pres:
+      paths:
+        - "gdps_20260317/g0/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000']
+    g0_gridpt_anal_eta:
+      paths:
+        - "gdps_20260317/g0/gridpt/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000']
+    g0_gridpt_anal_pres:
+      paths:
+        - "gdps_20260317/g0/gridpt/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000']
+    g0_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260317/g0/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000']
+    g0_gridpt_anal_sfcts:
+      paths:
+        - "gdps_20260317/g0/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000']
+    g1_gridpt_usr_anal_eta:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g1_gridpt_usr_trial_pres:
+      paths:
+        - "gdps_20260317/g1/gridpt.usr/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052518_006']
+    g1_gridpt_anal_pres:
+      paths:
+        - "gdps_20260317/g1/gridpt/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g1_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260317/g1/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g1_gridpt_anal_sfcts:
+      paths:
+        - "gdps_20260317/g1/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g2_dynbcor_anal_hyb:
+      paths:
+        - "gdps_20260317/g2/dynbcor/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g2_gridpt_usr_anal_diag:
+      paths:
+        - "gdps_20260317/g2/gridpt.usr/anal/diag/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052512_000']
+    g2_gridpt_usr_anal_eta:
+      paths:
+        - "gdps_20260317/g2/gridpt.usr/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g2_gridpt_usr_anal_eta_iau:
+      paths:
+        - "gdps_20260317/g2/gridpt.usr/anal/eta/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=1"
+      samples: ['2026052603_000_iau']
+    g2_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260317/g2/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g2_gridpt_anal_sfcts:
+      paths:
+        - "gdps_20260317/g2/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+    g3_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260317/g3/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052606_000']
+    g6_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260317/g6/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026052600_000']
+gdps_20260519:
+  comment: "unique_parquets=56 checkpoint_files=1796"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=1327"
+    - "{YYYYMMDDZZ}_{HHH}_extra  # n=86"
+    - "{YYYYMMDDZZ}_{HHH}_wxelements  # n=84"
+    - "{YYYYMMDDZZ}_{HHH}_2D_rotlatlon0.09  # n=80"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=80"
+    - "{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=80"
+    - "{YYYYMMDDZZ}_{HHH}_iau  # n=17"
+    - "{YYYYMMDDZZ}_{HHH}_tmp  # n=17"
+    - "{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=10"
+    - "{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=10"
+    - "{YYYYMMDDZZ}_{HHH}_nosfc  # n=3"
+    - "{YYYYMMDDZZ}_{HHH}_inc  # n=2"
+  specifications_by_file_group:
+    g1_gridpt_usr_prog_oce:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_rotlatlon0.09  # n=80"
+        - "gdps_20260519/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=80"
+        - "gdps_20260519/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=80"
+        - "gdps_20260519/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=10"
+        - "gdps_20260519/g1/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=10"
+      samples: ['2026073112_042_2D_rotlatlon0.09', '2026073112_021_2D_latlon0.2x0.2']
+    g0_gridpt_usr_prog_eta:
+      paths:
+        - "gdps_20260519/g0/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=85"
+        - "gdps_20260519/g0/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}_extra  # n=85"
+      samples: ['2026080100_073', '2026080100_046_extra']
+    g0_gridpt_usr_prog_diag:
+      paths:
+        - "gdps_20260519/g0/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=85"
+        - "gdps_20260519/g0/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}_wxelements  # n=84"
+      samples: ['2026080100_060_wxelements', '2026080100_073']
+    g1_gridpt_usr_prog_sampling:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=124"
+      samples: ['2026073112_047', '2026073112_007']
+    g1_wxelements:
+      paths:
+        - "gdps_20260519/g1/wxelements/{YYYYMMDDZZ}_{HHH}  # n=124"
+      samples: ['2026073112_047', '2026073112_007']
+    g0_gridpt_usr_prog_astro:
+      paths:
+        - "gdps_20260519/g0/gridpt.usr/prog/astro/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026080100_073', '2026080100_010']
+    g0_gridpt_usr_prog_pres:
+      paths:
+        - "gdps_20260519/g0/gridpt.usr/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026080100_073', '2026080100_010']
+    g0_gridpt_prog_eta:
+      paths:
+        - "gdps_20260519/g0/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026080100_073', '2026080100_010']
+    g0_gridpt_prog_hyb:
+      paths:
+        - "gdps_20260519/g0/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026080100_073', '2026080100_010']
+    g0_gridpt_prog_pres:
+      paths:
+        - "gdps_20260519/g0/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026080100_073', '2026080100_010']
+    g0_gridpt_usr_prog_sampling:
+      paths:
+        - "gdps_20260519/g0/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=84"
+      samples: ['2026080100_073', '2026080100_010']
+    g0_wxelements:
+      paths:
+        - "gdps_20260519/g0/wxelements/{YYYYMMDDZZ}_{HHH}  # n=84"
+      samples: ['2026080100_073', '2026080100_010']
+    g1_gridpt_prog_oce:
+      paths:
+        - "gdps_20260519/g1/gridpt/prog/oce/{YYYYMMDDZZ}_{HHH}  # n=81"
+      samples: ['2026073112_108', '2026073112_129']
+    g0_gridpt_prog_asep_aiv:
+      paths:
+        - "gdps_20260519/g0/gridpt/prog/asep/aiv/{YYYYMMDDZZ}_{HHH}  # n=17"
+        - "gdps_20260519/g0/gridpt/prog/asep/aiv/{YYYYMMDDZZ}_{HHH}_tmp  # n=17"
+      samples: ['2026080100_042', '2026080100_033_tmp']
+    g1_gridpt_prog_hyb:
+      paths:
+        - "gdps_20260519/g1/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=31"
+      samples: ['2026080100_010', '2026080100_025']
+    g1_gridpt_prog_pres:
+      paths:
+        - "gdps_20260519/g1/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=31"
+      samples: ['2026080100_010', '2026080100_025']
+    g1_gridpt_usr_prog_pres:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=29"
+      samples: ['2026080100_010', '2026080100_025']
+    g1_gridpt_usr_prog_eta:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=25"
+        - "gdps_20260519/g1/gridpt.usr/prog/eta/{YYYYMMDDZZ}_{HHH}_extra  # n=1"
+      samples: ['2026080100_010', '2026080100_019']
+    g1_gridpt_usr_prog_diag:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=23"
+      samples: ['2026080100_010', '2026080100_019']
+    g1_gridpt_prog_diag:
+      paths:
+        - "gdps_20260519/g1/gridpt/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=23"
+      samples: ['2026080100_010', '2026080100_019']
+    g0_cmot_stdf_g0_diag:
+      paths:
+        - "gdps_20260519/g0/cmot/stdf/g0/diag/{YYYYMMDDZZ}_{HHH}  # n=16"
+      samples: ['2026080100_010', '2026080100_008']
+    g1_gridpt_prog_std:
+      paths:
+        - "gdps_20260519/g1/gridpt/prog/std/{YYYYMMDDZZ}_{HHH}  # n=6"
+      samples: ['2026073112_108', '2026073112_072']
+    g0_gridpt_prog_hyb_iau:
+      paths:
+        - "gdps_20260519/g0/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026080100_001_iau', '2026080100_002_iau']
+    g0_gridpt_prog_pres_iau:
+      paths:
+        - "gdps_20260519/g0/gridpt/prog/pres/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026080100_001_iau', '2026080100_002_iau']
+    g1_gridpt_prog_hyb_iau:
+      paths:
+        - "gdps_20260519/g1/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026080100_001_iau', '2026080100_002_iau']
+    g1_gridpt_prog_pres_iau:
+      paths:
+        - "gdps_20260519/g1/gridpt/prog/pres/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026080100_001_iau', '2026080100_002_iau']
+    g0_gridpt_anal_hyb:
+      paths:
+        - "gdps_20260519/g0/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "gdps_20260519/g0/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+      samples: ['2026080100_000', '2026080100_000_nosfc']
+    g1_gridpt_usr_anal_pres:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}_inc  # n=1"
+        - "gdps_20260519/g1/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000_inc', '2026080100_000']
+    g1_gridpt_anal_hyb:
+      paths:
+        - "gdps_20260519/g1/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "gdps_20260519/g1/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+      samples: ['2026080100_000', '2026080100_000_nosfc']
+    g1_gridpt_trial_hyb:
+      paths:
+        - "gdps_20260519/g1/gridpt/trial/hyb/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    g2_gridpt_usr_anal_pres:
+      paths:
+        - "gdps_20260519/g2/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "gdps_20260519/g2/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}_inc  # n=1"
+      samples: ['2026073118_000', '2026073118_000_inc']
+    g2_gridpt_usr_trial_eta:
+      paths:
+        - "gdps_20260519/g2/gridpt.usr/trial/eta/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    g2_gridpt_usr_trial_pres:
+      paths:
+        - "gdps_20260519/g2/gridpt.usr/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    g2_gridpt_anal_hyb:
+      paths:
+        - "gdps_20260519/g2/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+        - "gdps_20260519/g2/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000_nosfc', '2026073118_000']
+    g2_gridpt_trial_hyb:
+      paths:
+        - "gdps_20260519/g2/gridpt/trial/hyb/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    g2_gridpt_trial_pres:
+      paths:
+        - "gdps_20260519/g2/gridpt/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    g0_gridpt_usr_anal_eta:
+      paths:
+        - "gdps_20260519/g0/gridpt.usr/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g0_gridpt_usr_anal_pres:
+      paths:
+        - "gdps_20260519/g0/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g0_gridpt_anal_eta:
+      paths:
+        - "gdps_20260519/g0/gridpt/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g0_gridpt_anal_pres:
+      paths:
+        - "gdps_20260519/g0/gridpt/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g0_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260519/g0/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g0_gridpt_anal_sfcts:
+      paths:
+        - "gdps_20260519/g0/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g1_gridpt_usr_anal_eta:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g1_gridpt_usr_trial_pres:
+      paths:
+        - "gdps_20260519/g1/gridpt.usr/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_006']
+    g1_gridpt_anal_pres:
+      paths:
+        - "gdps_20260519/g1/gridpt/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g1_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260519/g1/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g1_gridpt_anal_sfcts:
+      paths:
+        - "gdps_20260519/g1/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g1_gridpt_trial_pres:
+      paths:
+        - "gdps_20260519/g1/gridpt/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    g2_dynbcor_anal_hyb:
+      paths:
+        - "gdps_20260519/g2/dynbcor/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    g2_gridpt_usr_anal_diag:
+      paths:
+        - "gdps_20260519/g2/gridpt.usr/anal/diag/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073112_000']
+    g2_gridpt_usr_anal_eta:
+      paths:
+        - "gdps_20260519/g2/gridpt.usr/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    g2_gridpt_usr_anal_eta_iau:
+      paths:
+        - "gdps_20260519/g2/gridpt.usr/anal/eta/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=1"
+      samples: ['2026073121_000_iau']
+    g2_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260519/g2/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    g2_gridpt_anal_sfcts:
+      paths:
+        - "gdps_20260519/g2/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    g3_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260519/g3/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    g6_gridpt_anal_sfc:
+      paths:
+        - "gdps_20260519/g6/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+gdps_g6x:
+  comment: "unique_parquets=4 checkpoint_files=8"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=2"
+    - "{YYYYMMDDZZ}_{HHH}_rehm_Yan  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_rebm_Yan  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_anlm_Yan  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_rebm_Yin  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_anlm_Yin  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_rehm_Yin  # n=1"
+  specifications_by_file_group:
+    g6_gridpt_anal_sfc_Yan:
+      paths:
+        - "gdps_g6x/g6/gridpt/anal/sfc/Yan/{YYYYMMDDZZ}_{HHH}_rehm_Yan  # n=1"
+        - "gdps_g6x/g6/gridpt/anal/sfc/Yan/{YYYYMMDDZZ}_{HHH}_rebm_Yan  # n=1"
+        - "gdps_g6x/g6/gridpt/anal/sfc/Yan/{YYYYMMDDZZ}_{HHH}_anlm_Yan  # n=1"
+      samples: ['2026073100_000_rehm_Yan', '2026073100_000_rebm_Yan']
+    g6_gridpt_anal_sfc_Yin:
+      paths:
+        - "gdps_g6x/g6/gridpt/anal/sfc/Yin/{YYYYMMDDZZ}_{HHH}_rebm_Yin  # n=1"
+        - "gdps_g6x/g6/gridpt/anal/sfc/Yin/{YYYYMMDDZZ}_{HHH}_anlm_Yin  # n=1"
+        - "gdps_g6x/g6/gridpt/anal/sfc/Yin/{YYYYMMDDZZ}_{HHH}_rehm_Yin  # n=1"
+      samples: ['2026073100_000_rebm_Yin', '2026073100_000_anlm_Yin']
+    g6_gridpt_anal_sfc:
+      paths:
+        - "gdps_g6x/g6/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    g6_gridpt_trial_sfc:
+      paths:
+        - "gdps_g6x/g6/gridpt/trial/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_024']
+gdps_g6x_20260317:
+  comment: "unique_parquets=4 checkpoint_files=8"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=2"
+    - "{YYYYMMDDZZ}_{HHH}_rehm_Yan  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_rebm_Yan  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_anlm_Yan  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_rebm_Yin  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_anlm_Yin  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_rehm_Yin  # n=1"
+  specifications_by_file_group:
+    g6_gridpt_anal_sfc_Yan:
+      paths:
+        - "gdps_g6x_20260317/g6/gridpt/anal/sfc/Yan/{YYYYMMDDZZ}_{HHH}_rehm_Yan  # n=1"
+        - "gdps_g6x_20260317/g6/gridpt/anal/sfc/Yan/{YYYYMMDDZZ}_{HHH}_rebm_Yan  # n=1"
+        - "gdps_g6x_20260317/g6/gridpt/anal/sfc/Yan/{YYYYMMDDZZ}_{HHH}_anlm_Yan  # n=1"
+      samples: ['2026073100_000_rehm_Yan', '2026073100_000_rebm_Yan']
+    g6_gridpt_anal_sfc_Yin:
+      paths:
+        - "gdps_g6x_20260317/g6/gridpt/anal/sfc/Yin/{YYYYMMDDZZ}_{HHH}_rebm_Yin  # n=1"
+        - "gdps_g6x_20260317/g6/gridpt/anal/sfc/Yin/{YYYYMMDDZZ}_{HHH}_anlm_Yin  # n=1"
+        - "gdps_g6x_20260317/g6/gridpt/anal/sfc/Yin/{YYYYMMDDZZ}_{HHH}_rehm_Yin  # n=1"
+      samples: ['2026073100_000_rebm_Yin', '2026073100_000_anlm_Yin']
+    g6_gridpt_anal_sfc:
+      paths:
+        - "gdps_g6x_20260317/g6/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    g6_gridpt_trial_sfc:
+      paths:
+        - "gdps_g6x_20260317/g6/gridpt/trial/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_024']
+gdsps_20260317:
+  comment: "unique_parquets=0 checkpoint_files=0"
+  patterns_summary:
+  specifications_by_file_group:
+    # empty / no checkpoint
+gdwps_20260317:
+  comment: "unique_parquets=2 checkpoint_files=181"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=181"
+  specifications_by_file_group:
+    forecast_gridpt_prog_wave:
+      paths:
+        - "gdwps_20260317/forecast/gridpt/prog/wave/{YYYYMMDDZZ}_{HHH}  # n=177"
+      samples: ['2026073112_047', '2026073112_007']
+    pseudo-analysis_gridpt_pseudo_wave:
+      paths:
+        - "gdwps_20260317/pseudo-analysis/gridpt/pseudo/wave/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+geps_20260317:
+  comment: "unique_parquets=40 checkpoint_files=17030"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}  # n=13503"
+    - "{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=1452"
+    - "{YYYYMMDDZZ}_{HHH}_inc_{MMMM}  # n=813"
+    - "{YYYYMMDDZZ}_{HHH}_{MMMM}_raw  # n=768"
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}_sup  # n=252"
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}_wxelements  # n=147"
+    - "{YYYYMMDDZZ}_{HHH}  # n=56"
+    - "{YYYYMMDDZZ}_{HHH}_wxelements  # n=7"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_T8_12000_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_UV_12000_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_thumbnail  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_map_stdev  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_t7  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_RE_12000_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_PR_OCCUR_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_PR_INTVL_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_re  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_uv  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_T7_12000_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_pr  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_t8  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_CMC_pracc  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_analpertrms  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_analmean  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_analpertmean  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_analrms  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_pr  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_thumbnail  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_T7_12000_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_pracc  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_T8_12000_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_t7  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_uv  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_map_stdev  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_PR_OCCUR_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_PR_INTVL_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_t8  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_re  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_UV_12000_prob  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_NAEFS_RE_12000_prob  # n=1"
+  specifications_by_file_group:
+    e1_gridpt_prog_ens_glboce:
+      paths:
+        - "geps_20260317/e1/gridpt/prog/ens.glboce/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=2709"
+      samples: ['2026073112_264_008', '2026073112_039_015']
+    e1_pfprog_predictors_grid_ens_glb:
+      paths:
+        - "geps_20260317/e1/pfprog/predictors/grid/ens_glb/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=2709"
+      samples: ['2026073112_264_008', '2026073112_039_015']
+    e2_gridpt_naefs_cmc_prog_biasadjusted_cmcanal:
+      paths:
+        - "geps_20260317/e2/gridpt/naefs/cmc/prog/biasadjusted/cmcanal/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=2037"
+      samples: ['2026073112_264_008', '2026073112_039_015']
+    e0_gridpt_prog_ens_hyb:
+      paths:
+        - "geps_20260317/e0/gridpt/prog/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=1533"
+      samples: ['2026080100_061_009', '2026080100_040_018']
+    e2_gridpt_naefs_cmc_prog_biasadjusted_ncepreanal_cfsr:
+      paths:
+        - "geps_20260317/e2/gridpt/naefs/cmc/prog/biasadjusted/ncepreanal_cfsr/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=1365"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e0_gridpt_anal_ens_hyb:
+      paths:
+        - "geps_20260317/e0/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=257"
+        - "geps_20260317/e0/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_inc_{MMMM}  # n=257"
+        - "geps_20260317/e0/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}_raw  # n=256"
+      samples: ['2026080100_000_0002', '2026080100_000_0255_raw']
+    e1_gridpt_anal_ens_hyb:
+      paths:
+        - "geps_20260317/e1/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=257"
+        - "geps_20260317/e1/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_inc_{MMMM}  # n=257"
+        - "geps_20260317/e1/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}_raw  # n=256"
+      samples: ['2026073112_000_0045', '2026073112_000_0117_raw']
+    e2_gridpt_anal_ens_hyb:
+      paths:
+        - "geps_20260317/e2/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=257"
+        - "geps_20260317/e2/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_inc_{MMMM}  # n=257"
+        - "geps_20260317/e2/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}_raw  # n=256"
+      samples: ['2026073118_000_0032_raw', '2026073118_000_0056_raw']
+    e1_gridpt_prog_ens_glbdiag:
+      paths:
+        - "geps_20260317/e1/gridpt/prog/ens.glbdiag/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+        - "geps_20260317/e1/gridpt/prog/ens.glbdiag/{YYYYMMDDZZ}_{HHH}_{MMM}_wxelements  # n=147"
+        - "geps_20260317/e1/gridpt/prog/ens.glbdiag/{YYYYMMDDZZ}_{HHH}  # n=17"
+        - "geps_20260317/e1/gridpt/prog/ens.glbdiag/{YYYYMMDDZZ}_{HHH}_wxelements  # n=7"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e1_gridpt_usr_prog_ens_eta:
+      paths:
+        - "geps_20260317/e1/gridpt.usr/prog/ens.eta/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+        - "geps_20260317/e1/gridpt.usr/prog/ens.eta/{YYYYMMDDZZ}_{HHH}_{MMM}_sup  # n=126"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e1_gridpt_prog_ens_hyb:
+      paths:
+        - "geps_20260317/e1/gridpt/prog/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+        - "geps_20260317/e1/gridpt/prog/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMM}_sup  # n=126"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e1_gridpt_prog_ens_diag:
+      paths:
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_T8_12000_prob  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_UV_12000_prob  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_thumbnail  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_map_stdev  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_t7  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_RE_12000_prob  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_PR_OCCUR_prob  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_PR_INTVL_prob  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_re  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_uv  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_T7_12000_prob  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_pr  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_t8  # n=1"
+        - "geps_20260317/e1/gridpt/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_CMC_pracc  # n=1"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e1_gridpt_usr_prog_ens_mas:
+      paths:
+        - "geps_20260317/e1/gridpt.usr/prog/ens.mas/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e1_gridpt_usr_prog_ens_pres:
+      paths:
+        - "geps_20260317/e1/gridpt.usr/prog/ens.pres/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e1_gridpt_prog_ens_ncep_glbdiag:
+      paths:
+        - "geps_20260317/e1/gridpt/prog/ens.ncep.glbdiag/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e1_gridpt_prog_ens_pres:
+      paths:
+        - "geps_20260317/e1/gridpt/prog/ens.pres/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    e2_gridpt_trial_ens_hyb:
+      paths:
+        - "geps_20260317/e2/gridpt/trial/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=257"
+      samples: ['2026073118_006_0130', '2026073118_006_0175']
+    e2_gridpt_trial_ens_hyb-interpolated:
+      paths:
+        - "geps_20260317/e2/gridpt/trial/ens.hyb-interpolated/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=256"
+      samples: ['2026073118_006_0130', '2026073118_006_0175']
+    e1_gridpt_usr_prog_sampling:
+      paths:
+        - "geps_20260317/e1/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=147"
+        - "geps_20260317/e1/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=7"
+      samples: ['2026073112_072_005', '2026073112_048_004']
+    e0_gridpt_prog_ens_pres:
+      paths:
+        - "geps_20260317/e0/gridpt/prog/ens.pres/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=147"
+      samples: ['2026080100_060_003', '2026080100_000_003']
+    e1_gridpt_anal_ens_hyb_subsample:
+      paths:
+        - "geps_20260317/e1/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_inc_{MMMM}  # n=21"
+        - "geps_20260317/e1/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+      samples: ['2026073112_000_inc_0016', '2026073112_000_0011']
+    e2_gridpt_anal_ens_hyb_subsample:
+      paths:
+        - "geps_20260317/e2/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+        - "geps_20260317/e2/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_inc_{MMMM}  # n=21"
+      samples: ['2026073118_000_0009', '2026073118_000_0012']
+    e0_gridpt_anal_ens_hyb_subsample:
+      paths:
+        - "geps_20260317/e0/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+        - "geps_20260317/e0/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_analpertrms  # n=1"
+        - "geps_20260317/e0/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_analmean  # n=1"
+        - "geps_20260317/e0/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_analpertmean  # n=1"
+        - "geps_20260317/e0/gridpt/anal/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_analrms  # n=1"
+      samples: ['2026080100_000_0002', '2026080100_000_0006']
+    e0_gridpt_anal_ens_hyb_subsample_unperturbed:
+      paths:
+        - "geps_20260317/e0/gridpt/anal/ens.hyb.subsample.unperturbed/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+      samples: ['2026080100_000_0002', '2026080100_000_0006']
+    e1_gridpt_anal_ens_hyb_subsample_unperturbed:
+      paths:
+        - "geps_20260317/e1/gridpt/anal/ens.hyb.subsample.unperturbed/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+      samples: ['2026073112_000_0011', '2026073112_000_0014']
+    e1_gridpt_trial_ens_hyb_subsample:
+      paths:
+        - "geps_20260317/e1/gridpt/trial/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+      samples: ['2026073118_006_0010', '2026073118_006_0005']
+    e2_gridpt_anal_ens_hyb_subsample_unperturbed:
+      paths:
+        - "geps_20260317/e2/gridpt/anal/ens.hyb.subsample.unperturbed/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+      samples: ['2026073118_000_0009', '2026073118_000_0012']
+    e2_gridpt_trial_ens_hyb_subsample:
+      paths:
+        - "geps_20260317/e2/gridpt/trial/ens.hyb.subsample/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=21"
+      samples: ['2026073118_006_0010', '2026073118_006_0005']
+    e1_gridpt_prog_ens_naefs_glbdiag:
+      paths:
+        - "geps_20260317/e1/gridpt/prog/ens.naefs.glbdiag/{YYYYMMDDZZ}_{HHH}  # n=16"
+      samples: ['2026073112_384', '2026073112_360']
+    e2_gridpt_naefs_allcenters_prog_ens_diag:
+      paths:
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_pr  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_thumbnail  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_T7_12000_prob  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_pracc  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_T8_12000_prob  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_t7  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_uv  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_map_stdev  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_PR_OCCUR_prob  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_PR_INTVL_prob  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_t8  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_re  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_UV_12000_prob  # n=1"
+        - "geps_20260317/e2/gridpt/naefs/allcenters/prog/ens.diag/{YYYYMMDDZZ}_{HHH}_NAEFS_RE_12000_prob  # n=1"
+      samples: ['2026073112_360_NAEFS_pr', '2026073112_360_NAEFS_thumbnail']
+    e1_wxelements:
+      paths:
+        - "geps_20260317/e1/wxelements/{YYYYMMDDZZ}_{HHH}  # n=7"
+      samples: ['2026073112_072', '2026073112_120']
+    e0_gridpt_anal_sfc:
+      paths:
+        - "geps_20260317/e0/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    e0_gridpt_anal_sfcts:
+      paths:
+        - "geps_20260317/e0/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    e1_gridpt_anal_sfc:
+      paths:
+        - "geps_20260317/e1/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    e1_gridpt_anal_sfcts:
+      paths:
+        - "geps_20260317/e1/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    e2_dynbcor_anal_hyb:
+      paths:
+        - "geps_20260317/e2/dynbcor/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    e2_gridpt_usr_anal_ens_pres:
+      paths:
+        - "geps_20260317/e2/gridpt.usr/anal/ens.pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    e2_gridpt_anal_ens_pres:
+      paths:
+        - "geps_20260317/e2/gridpt/anal/ens.pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    e2_gridpt_anal_sfc:
+      paths:
+        - "geps_20260317/e2/gridpt/anal/sfc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    e2_gridpt_anal_sfcts:
+      paths:
+        - "geps_20260317/e2/gridpt/anal/sfcts/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+geps_parallel_20260317:
+  comment: "unique_parquets=0 checkpoint_files=0"
+  patterns_summary:
+  specifications_by_file_group:
+    # empty / no checkpoint
+gewps_20260317:
+  comment: "unique_parquets=2 checkpoint_files=714"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}  # n=714"
+  specifications_by_file_group:
+    forecast_gridpt_usr_prog_wave:
+      paths:
+        - "gewps_20260317/forecast/gridpt.usr/prog/wave/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+    forecast_gridpt_prog_wave:
+      paths:
+        - "gewps_20260317/forecast/gridpt/prog/wave/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+      samples: ['2026073112_264_008', '2026073112_288_018']
+giops_20260317:
+  comment: "unique_parquets=22 checkpoint_files=34"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=21"
+    - "{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=3"
+    - "{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=3"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=3"
+    - "{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=3"
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}_last  # n=1"
+  specifications_by_file_group:
+    gd_gridpt_usr_anal_oce:
+      paths:
+        - "giops_20260317/gd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=1"
+        - "giops_20260317/gd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=1"
+        - "giops_20260317/gd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=1"
+        - "giops_20260317/gd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "giops_20260317/gd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=1"
+      samples: ['2026072200_000_3D_ps5km60N', '2026072200_000_2D_ps5km60N']
+    gr_gridpt_usr_anal_oce:
+      paths:
+        - "giops_20260317/gr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "giops_20260317/gr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=1"
+        - "giops_20260317/gr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=1"
+        - "giops_20260317/gr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=1"
+        - "giops_20260317/gr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=1"
+      samples: ['2026072900_000', '2026072900_000_2D_ps5km60N']
+    gu_gridpt_usr_anal_oce:
+      paths:
+        - "giops_20260317/gu/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_latlon0.2x0.2  # n=1"
+        - "giops_20260317/gu/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=1"
+        - "giops_20260317/gu/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_latlon0.2x0.2  # n=1"
+        - "giops_20260317/gu/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "giops_20260317/gu/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=1"
+      samples: ['2026080100_000_3D_latlon0.2x0.2', '2026080100_000_2D_ps5km60N']
+    gd_SAM2_20260715_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gd/SAM2/20260715/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071500_000']
+    gd_SAM2_20260722_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gd/SAM2/20260722/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000']
+    gr_SAM2_20260722_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gr/SAM2/20260722/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000']
+    gr_SAM2_20260729_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gr/SAM2/20260729/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072900_000']
+    gu_SAM2_20260719_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260719/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071900_000']
+    gu_SAM2_20260720_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260720/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072000_000']
+    gu_SAM2_20260721_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260721/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072100_000']
+    gu_SAM2_20260722_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260722/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000']
+    gu_SAM2_20260723_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260723/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072300_000']
+    gu_SAM2_20260724_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260724/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072400_000']
+    gu_SAM2_20260725_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260725/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072500_000']
+    gu_SAM2_20260726_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260726/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072600_000']
+    gu_SAM2_20260727_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260727/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072700_000']
+    gu_SAM2_20260728_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260728/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072800_000']
+    gu_SAM2_20260729_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260729/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072900_000']
+    gu_SAM2_20260730_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260730/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073000_000']
+    gu_SAM2_20260731_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260731/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+    gu_SAM2_20260801_POSTPROC_STD_anal_oce:
+      paths:
+        - "giops_20260317/gu/SAM2/20260801/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    gu_gridpt_prog_glbhyb_orca025:
+      paths:
+        - "giops_20260317/gu/gridpt/prog/glbhyb_orca025/{YYYYMMDDZZ}_{HHH}_{MMM}_last  # n=1"
+      samples: ['2026073118_001_006_last']
+hrdpa_20260317:
+  comment: "unique_parquets=4 checkpoint_files=12"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=4"
+    - "{YYYYMMDDZZ}_{HHH}_sfc  # n=4"
+    - "{YYYYMMDDZZ}_{HHH}  # n=4"
+  specifications_by_file_group:
+    final_gridpt_capa_analyse_24h:
+      paths:
+        - "hrdpa_20260317/final/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "hrdpa_20260317/final/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "hrdpa_20260317/final/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+      samples: ['2026073112_000', '2026073112_000_sfc_rad']
+    final_gridpt_capa_analyse_6h:
+      paths:
+        - "hrdpa_20260317/final/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "hrdpa_20260317/final/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+        - "hrdpa_20260317/final/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000_sfc_rad', '2026073118_000_sfc']
+    preli_gridpt_capa_analyse_24h:
+      paths:
+        - "hrdpa_20260317/preli/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "hrdpa_20260317/preli/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "hrdpa_20260317/preli/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+      samples: ['2026073112_000', '2026073112_000_sfc_rad']
+    preli_gridpt_capa_analyse_6h:
+      paths:
+        - "hrdpa_20260317/preli/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+        - "hrdpa_20260317/preli/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "hrdpa_20260317/preli/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000_sfc', '2026080100_000_sfc_rad']
+hrdps_national_20260317:
+  comment: "unique_parquets=30 checkpoint_files=603"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=485"
+    - "{YYYYMMDDZZ}_{HHH}_extra  # n=49"
+    - "{YYYYMMDDZZ}_{HHH}_pcpn_model  # n=48"
+    - "{YYYYMMDDZZ}_{HHH}_iau  # n=17"
+    - "{YYYYMMDDZZ}_{HHH}_nosfc  # n=2"
+    - "{YYYYMMDDZZ}_{HHH}_raw  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_inc  # n=1"
+  specifications_by_file_group:
+    n1_gridpt_prog_eta:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}_extra  # n=49"
+        - "hrdps_national_20260317/n1/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_046_extra', '2026080100_029_extra']
+    n1_gridpt_usr_prog_diag:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=49"
+        - "hrdps_national_20260317/n1/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}_pcpn_model  # n=48"
+      samples: ['2026080100_010', '2026080100_034']
+    n1_gridpt_prog_hyb:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    n1_gridpt_prog_pres:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    n2_gridpt_prog_eta:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026020312_016', '2026020312_041']
+    n2_gridpt_prog_hyb:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026020312_016', '2026020312_041']
+    n2_gridpt_prog_pres:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026020312_016', '2026020312_041']
+    n1_gridpt_usr_prog_sampling:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=48"
+      samples: ['2026080100_010', '2026080100_034']
+    n1_wxelements:
+      paths:
+        - "hrdps_national_20260317/n1/wxelements/{YYYYMMDDZZ}_{HHH}  # n=48"
+      samples: ['2026080100_010', '2026080100_034']
+    n1_cmot_stdf_n1_diag:
+      paths:
+        - "hrdps_national_20260317/n1/cmot/stdf/n1/diag/{YYYYMMDDZZ}_{HHH}  # n=16"
+      samples: ['2026080100_010', '2026080100_008']
+    n1nc_ncweong_NoAnaWithBlend_gather:
+      paths:
+        - "hrdps_national_20260317/n1nc/ncweong/NoAnaWithBlend/gather/{YYYYMMDDZZ}_{HHH}  # n=7"
+      samples: ['2026080103_002', '2026080103_001']
+    n1nc_ncweong_WithAnaWithBlend_gather:
+      paths:
+        - "hrdps_national_20260317/n1nc/ncweong/WithAnaWithBlend/gather/{YYYYMMDDZZ}_{HHH}  # n=7"
+      samples: ['2026080103_002', '2026080103_001']
+    n1_gridpt_prog_hyb_iau:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026080100_001_iau', '2026080100_002_iau']
+    n1_gridpt_prog_pres_iau:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt/prog/pres/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026080100_001_iau', '2026080100_002_iau']
+    n2_gridpt_prog_hyb_iau:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026020312_001_iau', '2026020312_000_iau']
+    n2_gridpt_prog_pres_iau:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/prog/pres/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026020312_001_iau', '2026020312_000_iau']
+    n1nc_gridpt_anal_hyb:
+      paths:
+        - "hrdps_national_20260317/n1nc/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_raw  # n=1"
+        - "hrdps_national_20260317/n1nc/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_inc  # n=1"
+        - "hrdps_national_20260317/n1nc/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080103_000_raw', '2026080103_000_inc']
+    n2_gridpt_usr_trial_eta:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt.usr/trial/eta/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    n2_gridpt_usr_trial_pres:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt.usr/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    n2_gridpt_anal_hyb:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+        - "hrdps_national_20260317/n2/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000_nosfc', '2026073118_000']
+    n2_gridpt_trial_hyb:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/trial/hyb/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    n2_gridpt_trial_pres:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/trial/pres/{YYYYMMDDZZ}_{HHH}  # n=2"
+      samples: ['2026073118_000', '2026073118_006']
+    n1_gridpt_anal_hyb:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+      samples: ['2026080100_000_nosfc']
+    n1_gridpt_trial_hyb:
+      paths:
+        - "hrdps_national_20260317/n1/gridpt/trial/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_006']
+    n1nc_gridpt_trial_hyb:
+      paths:
+        - "hrdps_national_20260317/n1nc/gridpt/trial/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_003']
+    n1nc_gridpt_trial_wx:
+      paths:
+        - "hrdps_national_20260317/n1nc/gridpt/trial/wx/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_003']
+    n2_gridpt_usr_anal_eta:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt.usr/anal/eta/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    n2_gridpt_usr_anal_eta_iau:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt.usr/anal/eta/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=1"
+      samples: ['2026073121_000_iau']
+    n2_gridpt_usr_anal_pres:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt.usr/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    n2_gridpt_anal_pres:
+      paths:
+        - "hrdps_national_20260317/n2/gridpt/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+hrdps_west_20260317:
+  comment: "unique_parquets=7 checkpoint_files=341"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=293"
+    - "{YYYYMMDDZZ}_{HHH}_pcpn_model  # n=48"
+  specifications_by_file_group:
+    gridpt_usr_prog_diag:
+      paths:
+        - "hrdps_west_20260317/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=49"
+        - "hrdps_west_20260317/gridpt.usr/prog/diag/{YYYYMMDDZZ}_{HHH}_pcpn_model  # n=48"
+      samples: ['2026073112_035_pcpn_model', '2026073112_047']
+    gridpt_prog_eta:
+      paths:
+        - "hrdps_west_20260317/gridpt/prog/eta/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_prog_model:
+      paths:
+        - "hrdps_west_20260317/gridpt/prog/model/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_prog_pres:
+      paths:
+        - "hrdps_west_20260317/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_usr_prog_sampling:
+      paths:
+        - "hrdps_west_20260317/gridpt.usr/prog/sampling/{YYYYMMDDZZ}_{HHH}  # n=48"
+      samples: ['2026073112_047', '2026073112_007']
+    wxelements:
+      paths:
+        - "hrdps_west_20260317/wxelements/{YYYYMMDDZZ}_{HHH}  # n=48"
+      samples: ['2026073112_047', '2026073112_007']
+    gridpt_anal:
+      paths:
+        - "hrdps_west_20260317/gridpt/anal/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073112_000']
+nowcast_20260317:
+  comment: "unique_parquets=0 checkpoint_files=0"
+  patterns_summary:
+  specifications_by_file_group:
+    # empty / no checkpoint
+nsrps_20260317:
+  comment: "unique_parquets=86 checkpoint_files=990"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}  # n=482"
+    - "{YYYYMMDDZZ}_{HHH}  # n=311"
+    - "{YYYYMMDDZZ}_{HHH}_slfe  # n=54"
+    - "{YYYYMMDDZZ}_{HHH}_{HHH2}_scr_lvl  # n=50"
+    - "{YYYYMMDDZZ}_{HHH}_fra  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_ska  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_nel  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_gsl  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_gls  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_yuk  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_mck  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_bfu  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_cmb  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_chu  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_mm.fst  # n=7"
+    - "{YYYYMMDDZZ}_{HHH}_sno  # n=4"
+    - "{YYYYMMDDZZ}_{HHH}_sno_scr_lvl  # n=2"
+  specifications_by_file_group:
+    hrelps_gridpt_prog:
+      paths:
+        - "nsrps_20260317/hrelps/gridpt/prog/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=357"
+      samples: ['2026073100_312_000', '2026073100_000_016']
+    hrdlps_gridpt_prog_SPSYIN:
+      paths:
+        - "nsrps_20260317/hrdlps/gridpt/prog/SPSYIN/{YYYYMMDDZZ}_{HHH}  # n=145"
+      samples: ['2026073112_047', '2026073112_007']
+    dhps_gridpt_prog_hydrol:
+      paths:
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_fra  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_ska  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_nel  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_gsl  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_gls  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_yuk  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_mck  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_bfu  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_cmb  # n=6"
+        - "nsrps_20260317/dhps/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_chu  # n=6"
+      samples: ['2026073112_072_fra', '2026073112_072_ska']
+    caldas_ce_gridpt_analysis:
+      paths:
+        - "nsrps_20260317/caldas_ce/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+        - "nsrps_20260317/caldas_ce/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{HHH2}_scr_lvl  # n=25"
+        - "nsrps_20260317/caldas_ce/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_sno_scr_lvl  # n=1"
+        - "nsrps_20260317/caldas_ce/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_sno  # n=1"
+      samples: ['2026080100_000_003', '2026080100_000_010_scr_lvl']
+    caldas_cl_gridpt_analysis:
+      paths:
+        - "nsrps_20260317/caldas_cl/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{HHH2}_scr_lvl  # n=25"
+        - "nsrps_20260317/caldas_cl/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+        - "nsrps_20260317/caldas_cl/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_sno  # n=1"
+        - "nsrps_20260317/caldas_cl/gridpt/analysis/{YYYYMMDDZZ}_{HHH}_sno_scr_lvl  # n=1"
+      samples: ['2026073118_000_024_scr_lvl', '2026073118_000_002_scr_lvl']
+    shop_gridpt_prog_cycle_stlawrence:
+      paths:
+        - "nsrps_20260317/shop/gridpt/prog/cycle/stlawrence/{YYYYMMDDZZ}_{HHH}_slfe  # n=48"
+      samples: ['2026073118_017_slfe', '2026073118_024_slfe']
+    caldas_ce_gridpt_trial:
+      paths:
+        - "nsrps_20260317/caldas_ce/gridpt/trial/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+        - "nsrps_20260317/caldas_ce/gridpt/trial/{YYYYMMDDZZ}_{HHH}_sno  # n=1"
+      samples: ['2026073121_003_023', '2026073121_003_015']
+    caldas_cl_gridpt_trial:
+      paths:
+        - "nsrps_20260317/caldas_cl/gridpt/trial/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+        - "nsrps_20260317/caldas_cl/gridpt/trial/{YYYYMMDDZZ}_{HHH}_sno  # n=1"
+      samples: ['2026073115_003_013', '2026073115_003_016']
+    caldas_ce_gridpt_analysis_increments:
+      paths:
+        - "nsrps_20260317/caldas_ce/gridpt/analysis/increments/{YYYYMMDDZZ}_{HHH}  # n=25"
+      samples: ['2026080100_010', '2026080100_019']
+    caldas_cl_gridpt_analysis_increments:
+      paths:
+        - "nsrps_20260317/caldas_cl/gridpt/analysis/increments/{YYYYMMDDZZ}_{HHH}  # n=25"
+      samples: ['2026073118_022', '2026073118_018']
+    hrepa_hrepa_analyse_6h:
+      paths:
+        - "nsrps_20260317/hrepa/hrepa/analyse/6h/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=25"
+      samples: ['2026080100_000_003', '2026080100_000_022']
+    caldas_ce_gridpt_analysis_innovations:
+      paths:
+        - "nsrps_20260317/caldas_ce/gridpt/analysis/innovations/{YYYYMMDDZZ}_{HHH}  # n=24"
+      samples: ['2026080100_010', '2026080100_019']
+    caldas_cl_gridpt_analysis_innovations:
+      paths:
+        - "nsrps_20260317/caldas_cl/gridpt/analysis/innovations/{YYYYMMDDZZ}_{HHH}  # n=24"
+      samples: ['2026073118_022', '2026073118_018']
+    dhps_gridpt_anal_bfl:
+      paths:
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_gls  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_chu  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_fra  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_ska  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_bfu  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_yuk  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_gsl  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_cmb  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_mck  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_nel  # n=1"
+      samples: ['2026073100_012_gls', '2026073100_012_chu']
+    dhps_gridpt_anal_hydrol:
+      paths:
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_gls  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_chu  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_fra  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_ska  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_bfu  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_yuk  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_gsl  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_cmb  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_mck  # n=1"
+        - "nsrps_20260317/dhps/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_nel  # n=1"
+      samples: ['2026073100_012_gls', '2026073100_012_chu']
+    dhps_piloting_prog_hydrol:
+      paths:
+        - "nsrps_20260317/dhps/piloting/prog/hydrol/{YYYYMMDDZZ}_{HHH}_mm.fst  # n=6"
+      samples: ['2026073112_024_mm.fst', '2026073112_096_mm.fst']
+    shop_gridpt_anal_cycle_stlawrence:
+      paths:
+        - "nsrps_20260317/shop/gridpt/anal/cycle/stlawrence/{YYYYMMDDZZ}_{HHH}_slfe  # n=6"
+      samples: ['2026073112_004_slfe', '2026073112_002_slfe']
+    caldas_ce_gridpt_analysis_diag:
+      paths:
+        - "nsrps_20260317/caldas_ce/gridpt/analysis/diag/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    caldas_cl_gridpt_analysis_diag:
+      paths:
+        - "nsrps_20260317/caldas_cl/gridpt/analysis/diag/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    dhps_depot_CaLDAScalc:
+      paths:
+        - "nsrps_20260317/dhps/depot/CaLDAScalc/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073109_003']
+    dhps_piloting_anal_hydrol:
+      paths:
+        - "nsrps_20260317/dhps/piloting/anal/hydrol/{YYYYMMDDZZ}_{HHH}_mm.fst  # n=1"
+      samples: ['2026073100_012_mm.fst']
+    shop_gridpt_anal_steadysol_stlawrence:
+      paths:
+        - "nsrps_20260317/shop/gridpt/anal/steadysol/stlawrence/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    shop_outputs_experiment_SHOP_20260716000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260716000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071600_000']
+    shop_outputs_experiment_SHOP_20260716060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260716060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071606_000']
+    shop_outputs_experiment_SHOP_20260716120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260716120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071612_000']
+    shop_outputs_experiment_SHOP_20260716180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260716180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071618_000']
+    shop_outputs_experiment_SHOP_20260717000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260717000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071700_000']
+    shop_outputs_experiment_SHOP_20260717060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260717060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071706_000']
+    shop_outputs_experiment_SHOP_20260717120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260717120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071712_000']
+    shop_outputs_experiment_SHOP_20260717180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260717180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071718_000']
+    shop_outputs_experiment_SHOP_20260718000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260718000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071800_000']
+    shop_outputs_experiment_SHOP_20260718060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260718060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071806_000']
+    shop_outputs_experiment_SHOP_20260718120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260718120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071812_000']
+    shop_outputs_experiment_SHOP_20260718180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260718180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071818_000']
+    shop_outputs_experiment_SHOP_20260719000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260719000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071900_000']
+    shop_outputs_experiment_SHOP_20260719060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260719060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071906_000']
+    shop_outputs_experiment_SHOP_20260719120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260719120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071912_000']
+    shop_outputs_experiment_SHOP_20260719180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260719180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071918_000']
+    shop_outputs_experiment_SHOP_20260720000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260720000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072000_000']
+    shop_outputs_experiment_SHOP_20260720060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260720060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072006_000']
+    shop_outputs_experiment_SHOP_20260720120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260720120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072012_000']
+    shop_outputs_experiment_SHOP_20260720180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260720180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072018_000']
+    shop_outputs_experiment_SHOP_20260721000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260721000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072100_000']
+    shop_outputs_experiment_SHOP_20260721060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260721060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072106_000']
+    shop_outputs_experiment_SHOP_20260721120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260721120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072112_000']
+    shop_outputs_experiment_SHOP_20260721180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260721180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072118_000']
+    shop_outputs_experiment_SHOP_20260722000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260722000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000']
+    shop_outputs_experiment_SHOP_20260722060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260722060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072206_000']
+    shop_outputs_experiment_SHOP_20260722120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260722120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072212_000']
+    shop_outputs_experiment_SHOP_20260722180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260722180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072218_000']
+    shop_outputs_experiment_SHOP_20260723000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260723000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072300_000']
+    shop_outputs_experiment_SHOP_20260723060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260723060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072306_000']
+    shop_outputs_experiment_SHOP_20260723120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260723120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072312_000']
+    shop_outputs_experiment_SHOP_20260723180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260723180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072318_000']
+    shop_outputs_experiment_SHOP_20260724000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260724000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072400_000']
+    shop_outputs_experiment_SHOP_20260724060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260724060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072406_000']
+    shop_outputs_experiment_SHOP_20260724120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260724120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072412_000']
+    shop_outputs_experiment_SHOP_20260724180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260724180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072418_000']
+    shop_outputs_experiment_SHOP_20260725000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260725000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072500_000']
+    shop_outputs_experiment_SHOP_20260725060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260725060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072506_000']
+    shop_outputs_experiment_SHOP_20260725120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260725120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072512_000']
+    shop_outputs_experiment_SHOP_20260725180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260725180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072518_000']
+    shop_outputs_experiment_SHOP_20260726000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260726000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072600_000']
+    shop_outputs_experiment_SHOP_20260726060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260726060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072606_000']
+    shop_outputs_experiment_SHOP_20260726120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260726120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072612_000']
+    shop_outputs_experiment_SHOP_20260726180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260726180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072618_000']
+    shop_outputs_experiment_SHOP_20260727000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260727000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072700_000']
+    shop_outputs_experiment_SHOP_20260727060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260727060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072706_000']
+    shop_outputs_experiment_SHOP_20260727120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260727120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072712_000']
+    shop_outputs_experiment_SHOP_20260727180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260727180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072718_000']
+    shop_outputs_experiment_SHOP_20260728000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260728000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072800_000']
+    shop_outputs_experiment_SHOP_20260728060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260728060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072806_000']
+    shop_outputs_experiment_SHOP_20260728120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260728120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072812_000']
+    shop_outputs_experiment_SHOP_20260728180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260728180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072818_000']
+    shop_outputs_experiment_SHOP_20260729000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260729000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072900_000']
+    shop_outputs_experiment_SHOP_20260729060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260729060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072906_000']
+    shop_outputs_experiment_SHOP_20260729120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260729120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072912_000']
+    shop_outputs_experiment_SHOP_20260729180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260729180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072918_000']
+    shop_outputs_experiment_SHOP_20260730000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260730000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073000_000']
+    shop_outputs_experiment_SHOP_20260730060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260730060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073006_000']
+    shop_outputs_experiment_SHOP_20260730120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260730120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073012_000']
+    shop_outputs_experiment_SHOP_20260730180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260730180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073018_000']
+    shop_outputs_experiment_SHOP_20260731000000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260731000000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+    shop_outputs_experiment_SHOP_20260731060000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260731060000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073106_000']
+    shop_outputs_experiment_SHOP_20260731120000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260731120000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073112_000']
+    shop_outputs_experiment_SHOP_20260731180000_0_rpn:
+      paths:
+        - "nsrps_20260317/shop/outputs/experiment/SHOP/20260731180000/0/rpn/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+psmon_20260317:
+  comment: "unique_parquets=6 checkpoint_files=1040"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=1028"
+    - "{YYYYMMDDZZ}_{HHH}  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+  specifications_by_file_group:
+    gdfsoi_gridpt_prog_ens_hyb:
+      paths:
+        - "psmon_20260317/gdfsoi/gridpt/prog/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=514"
+      samples: ['2026073006_024_0147', '2026073006_024_0071']
+    gdfsoi_gridpt_anal_ens_hyb:
+      paths:
+        - "psmon_20260317/gdfsoi/gridpt/anal/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=257"
+      samples: ['2026073006_000_0084', '2026073006_000_0070']
+    gdfsoi_gridpt_trial_ens_hyb:
+      paths:
+        - "psmon_20260317/gdfsoi/gridpt/trial/ens.hyb/{YYYYMMDDZZ}_{HHH}_{MMMM}  # n=257"
+      samples: ['2026073000_006_0024', '2026073000_006_0178']
+    gdfsoi_gridpt_prog_hyb:
+      paths:
+        - "psmon_20260317/gdfsoi/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=7"
+      samples: ['2026073006_006', '2026073006_012']
+    gdfsoi_gridpt_prog_hyb_iau:
+      paths:
+        - "psmon_20260317/gdfsoi/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026073006_001_iau', '2026073006_003_iau']
+    gdfsoi_gridpt_anal_hyb:
+      paths:
+        - "psmon_20260317/gdfsoi/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073106_000']
+raqdps_20260317:
+  comment: "unique_parquets=5 checkpoint_files=370"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=198"
+    - "{YYYYMMDDZZ}_{HHH}_wxelements  # n=73"
+    - "{YYYYMMDDZZ}_{HHH}_aqhi_fields  # n=71"
+    - "{YYYYMMDDZZ}_{HHH}_pcpnintvl  # n=28"
+  specifications_by_file_group:
+    dbase_prog_machdiag:
+      paths:
+        - "raqdps_20260317/dbase/prog/machdiag/{YYYYMMDDZZ}_{HHH}_wxelements  # n=73"
+        - "raqdps_20260317/dbase/prog/machdiag/{YYYYMMDDZZ}_{HHH}  # n=51"
+        - "raqdps_20260317/dbase/prog/machdiag/{YYYYMMDDZZ}_{HHH}_pcpnintvl  # n=28"
+      samples: ['2026080100_060_wxelements', '2026080100_006_pcpnintvl']
+    dbase_prog_model:
+      paths:
+        - "raqdps_20260317/dbase/prog/model/{YYYYMMDDZZ}_{HHH}  # n=73"
+      samples: ['2026080100_010', '2026080100_034']
+    dbase_prog_pres:
+      paths:
+        - "raqdps_20260317/dbase/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=73"
+      samples: ['2026080100_010', '2026080100_034']
+    dbase_prog_aqhi_fstd:
+      paths:
+        - "raqdps_20260317/dbase/prog/aqhi/fstd/{YYYYMMDDZZ}_{HHH}_aqhi_fields  # n=71"
+      samples: ['2026080100_059_aqhi_fields', '2026080100_005_aqhi_fields']
+    dbase_prog_machextract:
+      paths:
+        - "raqdps_20260317/dbase/prog/machextract/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+rdaqa_20260317:
+  comment: "unique_parquets=5 checkpoint_files=5"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_qf  # n=2"
+    - "{YYYYMMDDZZ}_{HHH}_wxelements  # n=2"
+    - "{YYYYMMDDZZ}_{HHH}_qe  # n=1"
+  specifications_by_file_group:
+    sfcearly_gridpt_anal:
+      paths:
+        - "rdaqa_20260317/sfcearly/gridpt/anal/{YYYYMMDDZZ}_{HHH}_qe  # n=1"
+      samples: ['2026080102_000_qe']
+    sfcearly_gridpt_anal_diag:
+      paths:
+        - "rdaqa_20260317/sfcearly/gridpt/anal/diag/{YYYYMMDDZZ}_{HHH}_wxelements  # n=1"
+      samples: ['2026080102_000_wxelements']
+    sfcfinal_gridpt_anal:
+      paths:
+        - "rdaqa_20260317/sfcfinal/gridpt/anal/{YYYYMMDDZZ}_{HHH}_qf  # n=1"
+      samples: ['2026080101_000_qf']
+    sfcfinal_gridpt_anal_diag:
+      paths:
+        - "rdaqa_20260317/sfcfinal/gridpt/anal/diag/{YYYYMMDDZZ}_{HHH}_wxelements  # n=1"
+      samples: ['2026080101_000_wxelements']
+    sfcfw_gridpt_anal:
+      paths:
+        - "rdaqa_20260317/sfcfw/gridpt/anal/{YYYYMMDDZZ}_{HHH}_qf  # n=1"
+      samples: ['2026080101_000_qf']
+rdpa_20260317:
+  comment: "unique_parquets=4 checkpoint_files=14"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=4"
+    - "{YYYYMMDDZZ}_{HHH}_sfc  # n=4"
+    - "{YYYYMMDDZZ}_{HHH}  # n=4"
+    - "{YYYYMMDDZZ}_{HHH}_sfc_rad_sat  # n=2"
+  specifications_by_file_group:
+    final_gridpt_capa_analyse_24h:
+      paths:
+        - "rdpa_20260317/final/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "rdpa_20260317/final/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "rdpa_20260317/final/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc_rad_sat  # n=1"
+        - "rdpa_20260317/final/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+      samples: ['2026073112_000', '2026073112_000_sfc_rad']
+    final_gridpt_capa_analyse_6h:
+      paths:
+        - "rdpa_20260317/final/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "rdpa_20260317/final/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+        - "rdpa_20260317/final/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "rdpa_20260317/final/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc_rad_sat  # n=1"
+      samples: ['2026073118_000_sfc_rad', '2026073118_000_sfc']
+    preli_gridpt_capa_analyse_24h:
+      paths:
+        - "rdpa_20260317/preli/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "rdpa_20260317/preli/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "rdpa_20260317/preli/gridpt/capa/analyse/24h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+      samples: ['2026073112_000', '2026073112_000_sfc_rad']
+    preli_gridpt_capa_analyse_6h:
+      paths:
+        - "rdpa_20260317/preli/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc  # n=1"
+        - "rdpa_20260317/preli/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}_sfc_rad  # n=1"
+        - "rdpa_20260317/preli/gridpt/capa/analyse/6h/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000_sfc', '2026080100_000_sfc_rad']
+rdwps_20260317:
+  comment: "unique_parquets=14 checkpoint_files=371"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=371"
+  specifications_by_file_group:
+    forecast_gridpt_usr_prog_wave_nat:
+      paths:
+        - "rdwps_20260317/forecast/gridpt.usr/prog/wave/nat/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    forecast_gridpt_prog_wave_eri:
+      paths:
+        - "rdwps_20260317/forecast/gridpt/prog/wave/eri/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    forecast_gridpt_prog_wave_hum:
+      paths:
+        - "rdwps_20260317/forecast/gridpt/prog/wave/hum/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    forecast_gridpt_prog_wave_nep:
+      paths:
+        - "rdwps_20260317/forecast/gridpt/prog/wave/nep/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    forecast_gridpt_prog_wave_nwa:
+      paths:
+        - "rdwps_20260317/forecast/gridpt/prog/wave/nwa/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    forecast_gridpt_prog_wave_ont:
+      paths:
+        - "rdwps_20260317/forecast/gridpt/prog/wave/ont/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    forecast_gridpt_prog_wave_sup:
+      paths:
+        - "rdwps_20260317/forecast/gridpt/prog/wave/sup/{YYYYMMDDZZ}_{HHH}  # n=49"
+      samples: ['2026080100_010', '2026080100_034']
+    pseudo-analysis_gridpt_usr_pseudo_wave_nat:
+      paths:
+        - "rdwps_20260317/pseudo-analysis/gridpt.usr/pseudo/wave/nat/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+    pseudo-analysis_gridpt_pseudo_wave_eri:
+      paths:
+        - "rdwps_20260317/pseudo-analysis/gridpt/pseudo/wave/eri/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+    pseudo-analysis_gridpt_pseudo_wave_hum:
+      paths:
+        - "rdwps_20260317/pseudo-analysis/gridpt/pseudo/wave/hum/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+    pseudo-analysis_gridpt_pseudo_wave_nep:
+      paths:
+        - "rdwps_20260317/pseudo-analysis/gridpt/pseudo/wave/nep/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+    pseudo-analysis_gridpt_pseudo_wave_nwa:
+      paths:
+        - "rdwps_20260317/pseudo-analysis/gridpt/pseudo/wave/nwa/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+    pseudo-analysis_gridpt_pseudo_wave_ont:
+      paths:
+        - "rdwps_20260317/pseudo-analysis/gridpt/pseudo/wave/ont/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+    pseudo-analysis_gridpt_pseudo_wave_sup:
+      paths:
+        - "rdwps_20260317/pseudo-analysis/gridpt/pseudo/wave/sup/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026073118_002', '2026073118_003']
+reps_20260317:
+  comment: "unique_parquets=6 checkpoint_files=425"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}  # n=421"
+    - "{YYYYMMDDZZ}_{HHH}  # n=4"
+  specifications_by_file_group:
+    forecast_gridpt_prog_ens_regdiag:
+      paths:
+        - "reps_20260317/forecast/gridpt/prog/ens.regdiag/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=84"
+        - "reps_20260317/forecast/gridpt/prog/ens.regdiag/{YYYYMMDDZZ}_{HHH}  # n=4"
+      samples: ['2026080100_000_003', '2026080100_024_008']
+    forecast_gridpt_usr_prog_ens_regeta:
+      paths:
+        - "reps_20260317/forecast/gridpt.usr/prog/ens.regeta/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=84"
+      samples: ['2026080100_000_003', '2026080100_024_008']
+    forecast_gridpt_usr_prog_ens_regpres:
+      paths:
+        - "reps_20260317/forecast/gridpt.usr/prog/ens.regpres/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=84"
+      samples: ['2026080100_000_003', '2026080100_024_008']
+    forecast_gridpt_prog_ens_regmodel:
+      paths:
+        - "reps_20260317/forecast/gridpt/prog/ens.regmodel/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=84"
+      samples: ['2026080100_000_003', '2026080100_024_008']
+    forecast_gridpt_prog_wave:
+      paths:
+        - "reps_20260317/forecast/gridpt/prog/wave/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=84"
+      samples: ['2026080100_000_003', '2026080100_024_008']
+    forecast_gridpt_usr_gridpt_usr_prog_ens_regpres:
+      paths:
+        - "reps_20260317/forecast/gridpt.usr/gridpt.usr/prog/ens.regpres/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=1"
+      samples: ['2026010506_024_015']
+resps_20260317:
+  comment: "unique_parquets=4 checkpoint_files=44"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=44"
+  specifications_by_file_group:
+    forecast_diag:
+      paths:
+        - "resps_20260317/forecast/diag/{YYYYMMDDZZ}_{HHH}  # n=21"
+      samples: ['2026073112_007', '2026073112_002']
+    forecast_gridpt_prog:
+      paths:
+        - "resps_20260317/forecast/gridpt/prog/{YYYYMMDDZZ}_{HHH}  # n=21"
+      samples: ['2026073112_007', '2026073112_002']
+    forecast_gridpt_avg_prog_surge:
+      paths:
+        - "resps_20260317/forecast/gridpt/avg/prog_surge/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    forecast_gridpt_avg_prog_surge_tides:
+      paths:
+        - "resps_20260317/forecast/gridpt/avg/prog_surge_tides/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+riops_20260317:
+  comment: "unique_parquets=27 checkpoint_files=372"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=109"
+    - "{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=88"
+    - "{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=88"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon0.1x0.1  # n=85"
+    - "{YYYYMMDDZZ}_{HHH}_{MMM}  # n=2"
+  specifications_by_file_group:
+    main_gridpt_usr_prog_riops:
+      paths:
+        - "riops_20260317/main/gridpt.usr/prog/riops/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=85"
+        - "riops_20260317/main/gridpt.usr/prog/riops/{YYYYMMDDZZ}_{HHH}_2D_latlon0.1x0.1  # n=85"
+        - "riops_20260317/main/gridpt.usr/prog/riops/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=85"
+      samples: ['2026073118_052_3D_ps5km60N', '2026073118_065_3D_ps5km60N']
+    main_gridpt_prog_riops:
+      paths:
+        - "riops_20260317/main/gridpt/prog/riops/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026073118_040', '2026073118_067']
+    rd_gridpt_usr_anal_oce:
+      paths:
+        - "riops_20260317/rd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=1"
+        - "riops_20260317/rd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=1"
+        - "riops_20260317/rd/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000_3D_ps5km60N', '2026072200_000_2D_ps5km60N']
+    rr_gridpt_usr_anal_oce:
+      paths:
+        - "riops_20260317/rr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "riops_20260317/rr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=1"
+        - "riops_20260317/rr/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=1"
+      samples: ['2026072900_000', '2026072900_000_2D_ps5km60N']
+    ru_gridpt_usr_anal_oce:
+      paths:
+        - "riops_20260317/ru/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_2D_ps5km60N  # n=1"
+        - "riops_20260317/ru/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+        - "riops_20260317/ru/gridpt.usr/anal/oce/{YYYYMMDDZZ}_{HHH}_3D_ps5km60N  # n=1"
+      samples: ['2026080100_000_2D_ps5km60N', '2026080100_000']
+    ru_gridpt_prog_atm_creg12:
+      paths:
+        - "riops_20260317/ru/gridpt/prog/atm_creg12/{YYYYMMDDZZ}_{HHH}_{MMM}  # n=2"
+      samples: ['2026073112_012_033', '2026073112_006_015']
+    rd_SAM2_20260715_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/rd/SAM2/20260715/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071500_000']
+    rd_SAM2_20260722_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/rd/SAM2/20260722/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000']
+    rips_late_gridpt_usr_anal_riops:
+      paths:
+        - "riops_20260317/rips_late/gridpt.usr/anal/riops/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    rr_SAM2_20260722_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/rr/SAM2/20260722/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000']
+    rr_SAM2_20260729_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/rr/SAM2/20260729/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072900_000']
+    ru_SAM2_20260719_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260719/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026071900_000']
+    ru_SAM2_20260720_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260720/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072000_000']
+    ru_SAM2_20260721_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260721/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072100_000']
+    ru_SAM2_20260722_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260722/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072200_000']
+    ru_SAM2_20260723_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260723/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072300_000']
+    ru_SAM2_20260724_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260724/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072400_000']
+    ru_SAM2_20260725_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260725/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072500_000']
+    ru_SAM2_20260726_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260726/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072600_000']
+    ru_SAM2_20260727_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260727/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072700_000']
+    ru_SAM2_20260728_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260728/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072800_000']
+    ru_SAM2_20260729_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260729/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026072900_000']
+    ru_SAM2_20260730_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260730/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073000_000']
+    ru_SAM2_20260731_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260731/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073100_000']
+    ru_SAM2_20260801_POSTPROC_STD_anal_oce:
+      paths:
+        - "riops_20260317/ru/SAM2/20260801/POSTPROC/STD/anal/oce/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    ru_gridpt_anal:
+      paths:
+        - "riops_20260317/ru/gridpt/anal/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    ru_gridpt_ice_diag:
+      paths:
+        - "riops_20260317/ru/gridpt/ice.diag/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+wcps_20260317:
+  comment: "unique_parquets=19 checkpoint_files=598"
+  patterns_summary:
+    - "{YYYYMMDDZZ}_{HHH}  # n=308"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon0.008  # n=170"
+    - "{YYYYMMDDZZ}_{HHH}_2D_latlon0.01  # n=85"
+    - "{YYYYMMDDZZ}_{HHH}_iau  # n=8"
+    - "{YYYYMMDDZZ}_{HHH}_gls  # n=6"
+    - "{YYYYMMDDZZ}_{HHH}_gsl  # n=6"
+    - "{YYYYMMDDZZ}_{HHH}_bfu  # n=6"
+    - "{YYYYMMDDZZ}_{HHH}_mm.fst  # n=5"
+    - "{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_ERR_GE  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_ERR_TM  # n=1"
+    - "{YYYYMMDDZZ}_{HHH}_ERR_GL  # n=1"
+  specifications_by_file_group:
+    wf_gridpt_usr_prog_oce:
+      paths:
+        - "wcps_20260317/wf/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_latlon0.008  # n=85"
+        - "wcps_20260317/wf/gridpt.usr/prog/oce/{YYYYMMDDZZ}_{HHH}_2D_latlon0.01  # n=85"
+      samples: ['2026073118_013_2D_latlon0.008', '2026073118_062_2D_latlon0.008']
+    wf_gridpt_usr_prog_hyb:
+      paths:
+        - "wcps_20260317/wf/gridpt.usr/prog/hyb/{YYYYMMDDZZ}_{HHH}_2D_latlon0.008  # n=85"
+      samples: ['2026073118_013_2D_latlon0.008', '2026073118_062_2D_latlon0.008']
+    wf_gridpt_prog_hyb:
+      paths:
+        - "wcps_20260317/wf/gridpt/prog/hyb/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026073118_040', '2026073118_067']
+    wf_gridpt_prog_oce:
+      paths:
+        - "wcps_20260317/wf/gridpt/prog/oce/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026073118_040', '2026073118_067']
+    wf_gridpt_prog_pres:
+      paths:
+        - "wcps_20260317/wf/gridpt/prog/pres/{YYYYMMDDZZ}_{HHH}  # n=85"
+      samples: ['2026073118_040', '2026073118_067']
+    wf_gridpt_prog_diag:
+      paths:
+        - "wcps_20260317/wf/gridpt/prog/diag/{YYYYMMDDZZ}_{HHH}  # n=48"
+      samples: ['2026073118_040', '2026073118_022']
+    wh_gridpt_prog_hydrol:
+      paths:
+        - "wcps_20260317/wh/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_gls  # n=4"
+        - "wcps_20260317/wh/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_gsl  # n=4"
+        - "wcps_20260317/wh/gridpt/prog/hydrol/{YYYYMMDDZZ}_{HHH}_bfu  # n=4"
+      samples: ['2026073118_096_gls', '2026073118_096_gsl']
+    wf_gridpt_prog_hyb_iau:
+      paths:
+        - "wcps_20260317/wf/gridpt/prog/hyb/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026073118_003_iau', '2026073118_000_iau']
+    wf_gridpt_prog_pres_iau:
+      paths:
+        - "wcps_20260317/wf/gridpt/prog/pres/iau/{YYYYMMDDZZ}_{HHH}_iau  # n=4"
+      samples: ['2026073118_003_iau', '2026073118_000_iau']
+    wh_piloting_prog_hydrol:
+      paths:
+        - "wcps_20260317/wh/piloting/prog/hydrol/{YYYYMMDDZZ}_{HHH}_mm.fst  # n=4"
+      samples: ['2026073118_048_mm.fst', '2026073118_024_mm.fst']
+    wa_depot_pa_monitor_stats_PA_minus_cmca:
+      paths:
+        - "wcps_20260317/wa/depot/pa_monitor/stats/PA_minus_cmca/{YYYYMMDDZZ}_{HHH}_ERR_GE  # n=1"
+        - "wcps_20260317/wa/depot/pa_monitor/stats/PA_minus_cmca/{YYYYMMDDZZ}_{HHH}_ERR_TM  # n=1"
+        - "wcps_20260317/wa/depot/pa_monitor/stats/PA_minus_cmca/{YYYYMMDDZZ}_{HHH}_ERR_GL  # n=1"
+      samples: ['2026080100_000_ERR_GE', '2026080100_000_ERR_TM']
+    wh_gridpt_anal_bfl:
+      paths:
+        - "wcps_20260317/wh/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_bfu  # n=1"
+        - "wcps_20260317/wh/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_gls  # n=1"
+        - "wcps_20260317/wh/gridpt/anal/bfl/{YYYYMMDDZZ}_{HHH}_gsl  # n=1"
+      samples: ['2026073106_012_bfu', '2026073106_012_gls']
+    wh_gridpt_anal_hydrol:
+      paths:
+        - "wcps_20260317/wh/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_bfu  # n=1"
+        - "wcps_20260317/wh/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_gls  # n=1"
+        - "wcps_20260317/wh/gridpt/anal/hydrol/{YYYYMMDDZZ}_{HHH}_gsl  # n=1"
+      samples: ['2026073106_012_bfu', '2026073106_012_gls']
+    wf_gridpt_anal_hyb:
+      paths:
+        - "wcps_20260317/wf/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}_nosfc  # n=1"
+        - "wcps_20260317/wf/gridpt/anal/hyb/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000_nosfc', '2026073118_000']
+    wa_depot_pa_monitor_PA:
+      paths:
+        - "wcps_20260317/wa/depot/pa_monitor/PA/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    wa_depot_pa_monitor_cmca:
+      paths:
+        - "wcps_20260317/wa/depot/pa_monitor/cmca/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    wa_gridpt_anal_wcps:
+      paths:
+        - "wcps_20260317/wa/gridpt/anal/wcps/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026080100_000']
+    wf_gridpt_anal_pres:
+      paths:
+        - "wcps_20260317/wf/gridpt/anal/pres/{YYYYMMDDZZ}_{HHH}  # n=1"
+      samples: ['2026073118_000']
+    wh_piloting_anal_hydrol:
+      paths:
+        - "wcps_20260317/wh/piloting/anal/hydrol/{YYYYMMDDZZ}_{HHH}_mm.fst  # n=1"
+      samples: ['2026073106_012_mm.fst']

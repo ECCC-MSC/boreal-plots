@@ -1,0 +1,172 @@
+[build-system]
+requires = ["hatchling", "hatch-vcs"]
+build-backend = "hatchling.build"
+
+[project]
+name = "boreal-plots"
+dynamic = ["version"]
+description = "Boreal plots: opinionated plotting for CMC xarray cubes (matplotlib + HoloViz)"
+readme = "README.md"
+license = "LGPL-3.0-or-later"
+requires-python = ">=3.12"
+authors = [{ name = "Environment and Climate Change Canada" }]
+dependencies = []
+
+[project.scripts]
+boreal-plots = "boreal.plots.serve:main"
+
+[project.optional-dependencies]
+mpl = ["matplotlib", "cartopy"]
+hv = ["holoviews", "hvplot", "geoviews", "bokeh", "panel"]
+spectra = ["boreal-stat"]
+ops = ["polars", "pyarrow", "pyyaml"]
+
+[project.urls]
+Homepage = "https://github.com/ECCC-MSC/boreal-plots"
+"Bug Tracker" = "https://github.com/ECCC-MSC/boreal-plots/issues"
+
+[tool.hatch.version]
+source = "vcs"
+scheme = "calver"
+pattern = "v{year}.{month}.{build}"
+raw-options = { root = ".", git_describe_command = "git describe --dirty --tags --long --match 'v20*'" }
+fallback-version = "2026.10.0"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/boreal", "src/cmcviz"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data/ops/fst_path_patterns.yaml" = "boreal/plots/data/ops/fst_path_patterns.yaml"
+"data/ops/all_unique.sample.parquet" = "boreal/plots/data/ops/all_unique.sample.parquet"
+"data/ops/SOURCE.txt" = "boreal/plots/data/ops/SOURCE.txt"
+"src/boreal/plots/assets/ECCC_logo.png" = "boreal/plots/assets/ECCC_logo.png"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "src/boreal",
+  "src/cmcviz",
+  "scripts",
+  "conda-recipe",
+  "tests",
+  "data/ops",
+  "README.md",
+  "PACKAGING.md",
+  "docs",
+  "LICENSE",
+  "pyproject.toml",
+  "Makefile",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = ["-ra"]
+markers = [
+  "integration: live CMC filesystem checks (set CMC_VIZ_OPS_LIVE=1)",
+]
+
+[tool.pixi.workspace]
+channels = [
+  # aether (internal conda) pulls Modular max — same channel order as boreal-postproc / boreal-io
+  "https://conda.modular.com/max-nightly",
+  "fortiers",
+  "conda-forge",
+]
+platforms = ["linux-64"]
+channel-priority = "disabled"
+
+[tool.pixi.dependencies]
+python = ">=3.12,<3.14"
+xarray = ">=2024.1"
+pyyaml = ">=6"
+
+[tool.pixi.feature.local.pypi-dependencies]
+boreal-plots = { path = ".", editable = true }
+
+[tool.pixi.feature.dev.dependencies]
+pytest = ">=8.0"
+matplotlib = ">=3.8"
+cartopy = "*"
+aether = ">=2026.10.4"
+polars = "*"
+pyarrow = "*"
+# HoloViz stack — soft-align Snow Explorer lock (panel 1.9 / hv 1.23 / gv 1.15 / bokeh <3.10)
+holoviews = ">=1.23,<1.24"
+hvplot = ">=0.12,<0.13"
+geoviews = ">=1.15,<1.16"
+bokeh = ">=3.7,<3.10"
+panel = ">=1.9,<1.10"
+panel-material-ui = "*"
+param = "*"
+
+[tool.pixi.feature.dev.pypi-dependencies]
+ruff = ">=0.16.2,<0.17"
+# Sibling checkout (CI clones it next to the project; local: keep ../boreal-colormaps).
+boreal-colormaps = { path = "../boreal-colormaps", editable = true }
+boreal-io = { path = "../boreal-io", editable = true }
+
+[tool.pixi.feature.packaging.dependencies]
+hatch = "*"
+hatchling = "*"
+hatch-vcs = "*"
+jinja2 = "*"
+rattler-build = "*"
+pyyaml = "*"
+tomli = ">=2.0.1"
+
+[tool.pixi.environments]
+default = { features = ["local"], solve-group = "default" }
+packaging = { features = ["local", "packaging"], solve-group = "default" }
+
+[tool.pixi.environments.dev]
+features = ["local", "dev"]
+solve-group = "default"
+
+[tool.pixi.feature.dev.tasks]
+lint = "ruff check src tests scripts && ruff format --check src tests scripts"
+lint-fix = "ruff check src tests scripts --fix && ruff format src tests scripts"
+test = "pytest -q"
+artifacts = "python scripts/render_artifacts.py"
+vendor-ops = "python scripts/vendor_ops.py"
+gallery = "python scripts/gallery.py"
+
+[tool.pixi.feature.packaging.tasks]
+generate-recipe = "python scripts/generate_recipe.py"
+conda-build = "bash scripts/conda/build.sh"
+conda-test = "bash scripts/conda/test_package.sh"
+test-publish = "bash scripts/conda/test_publish.sh"
+publish = "bash scripts/conda/publish.sh"
+publish-ssh = "bash scripts/conda/publish_ssh.sh"
+publish-fortiers = "bash scripts/conda/upload_fortiers.sh"
+index-channel = "bash scripts/conda/index_channel.sh"
+reindex-channel = "bash scripts/conda/reindex_channel.sh"
+
+[tool.boreal-plots]
+conda_output = "build/channel"
+publish_dir = ""
+publish_group = ""
+fortiers_owner = "fortiers"
+fortiers_channel = ""
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "RUF"]
+ignore = [
+  "E501",
+  "B008",
+  "SIM108",
+  "RUF002",
+  "RUF003",
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["E402"]
+"**/__init__.py" = ["F401"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"

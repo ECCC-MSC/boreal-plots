@@ -1,0 +1,57 @@
+# Local skill clones (install into .cursor/skills/ instead)
+holoviz-skills/
+inspiration/
+
+# Pixi / Python
+.pixi/
+.pixi-home/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+conda-recipe/recipe.yaml
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+
+# Notebooks / local outputs
+.ipynb_checkpoints/
+*.png
+*.pdf
+!docs/**/*.png
+out/
+tmp/
+
+# Ops catalog parquet (large; regenerate or LFS — see data/ops/README.md)
+data/ops/*.parquet
+!data/ops/all_unique.sample.parquet
+data/ops/*.parquet.sha256
+
+# Usage ledger (local)
+.cmc_viz_ledger/
+*.jsonl
+
+# Secrets / env
+.env
+.env.*
+site.local.yaml
+
+# Keep package assets
+!src/boreal/plots/assets/*.png
+
+# Local OSS scrub playbook (site paths / names)
+CLEANUP_GUIDE.md

@@ -1,0 +1,3 @@
+# noarch python — no compiler / per-Python build matrix
+target_platform:
+  - noarch

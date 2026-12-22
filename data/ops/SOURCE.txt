@@ -1,0 +1,3 @@
+vendored_at=2026-10-08T22:16:45Z
+upstream=`classifier_root` in site.local.yaml
+upstream_commit=46d991b7d694a7f7ee19254f6f45b8719fd355a1

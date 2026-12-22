@@ -1,0 +1,31 @@
+# Example 2x2 compose document (synthetic-friendly var names).
+# Drive with: cv.compose(ds, "examples/four_panel.yaml")
+version: 1
+layout: "2x2"
+backend: mpl
+suptitle: "Surface package"
+panel_labels: false
+brand: true
+share_colorbar: false
+panels:
+  - kind: map
+    var: TT
+    coastlines: true
+  - kind: map
+    var: WSPEED
+    coastlines: true
+    overlays:
+      - type: barbs
+        u: UU
+        v: VV
+        stride: 8
+  - kind: map
+    var: PN
+    coastlines: true
+    overlays:
+      - type: isolines
+        levels: 10
+        color: k
+  - kind: map
+    var: GZ
+    coastlines: true

@@ -1,0 +1,21 @@
+[workspace]
+name = "boreal-plots-ssm"
+channels = [
+  "https://conda.modular.com/max-nightly",
+  "fortiers",
+  "conda-forge",
+]
+platforms = ["linux-64"]
+channel-priority = "disabled"
+
+[dependencies]
+python = ">=3.12,<3.13"
+boreal-plots = ">=2026.12.4"
+boreal-io = ">=2026.12.10"
+boreal-colormaps = ">=2026.11.3"
+aether = ">=2026.12.4"
+max = "==26.8.0.dev2026111105"
+matplotlib = ">=3.8"
+cartopy = "*"
+xarray = ">=2024.1"
+pyyaml = ">=6"

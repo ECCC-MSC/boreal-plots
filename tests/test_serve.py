@@ -191,3 +191,67 @@ def test_serve_stream_multi_request_and_quit() -> None:
     assert lines[0]["ok"] is True
     assert lines[1]["ok"] is False
     assert lines[2]["ok"] is True
+
+
+def test_compute_stats_and_render_numeric_safety(monkeypatch: pytest.MonkeyPatch) -> None:
+    from boreal.plots.serve import _compute_stats, _make_snippet, _mask_coord_seams
+
+    # Complex arrays use magnitude without warnings.
+    st = _compute_stats(np.array([[3.0 + 4.0j, 0.0 + 0.0j]]))
+    assert st["min"] == pytest.approx(0.0)
+    assert st["max"] == pytest.approx(5.0)
+
+    # Non-numeric arrays raise clean ValueError.
+    with pytest.raises(ValueError, match="Non-numeric"):
+        _compute_stats(np.array([["a", "b"], ["c", "d"]]))
+
+    # Snippet includes ip1, ip2, mode.
+    snip = _make_snippet("/tmp/x.std", "TT", "viridis", ip1=500, ip2=12, mode="fast")
+    assert "mode=fast" in snip
+    assert "ip1=500" in snip
+    assert "ip2=12" in snip
+
+    # Seam mask catches jumps along both axis=0 and axis=1.
+    lat = np.array([[0.0, 0.0], [1.0, 1.0]])
+    lon_jump1 = np.array([[-179.0, 179.0], [-179.0, 179.0]])
+    d1 = _mask_coord_seams(lon_jump1, lat, np.ones((2, 2)))
+    assert np.all(np.isnan(d1))
+    lon_jump0 = np.array([[-179.0, -179.0], [179.0, 179.0]])
+    d0 = _mask_coord_seams(lon_jump0, lat, np.ones((2, 2)))
+    assert np.all(np.isnan(d0))
+
+    # Non-finite coordinates return clean worker error.
+    fake_idx = SimpleNamespace(rows=[{"nomvar": "TT", "ip1": 0, "ip2": 0, "addr": 1, "grtyp": "Z", "ni": 4, "nj": 4}])
+    monkeypatch.setattr("boreal.plots.serve._get_scan", lambda _path: fake_idx)
+    monkeypatch.setattr(
+        "boreal.plots.serve.bio.read_record",
+        lambda _idx, _row: SimpleNamespace(values=np.ones((4, 4), dtype=np.float32)),
+    )
+    monkeypatch.setattr(
+        "boreal.plots.serve._get_coords",
+        lambda _p, _r, _i: (np.full((4, 4), np.nan), np.zeros((4, 4)), False),
+    )
+    resp, _ = handle_request({"id": 99, "op": "render", "mode": "map", "path": "/fake/nan.std", "nomvar": "TT"})
+    assert resp["ok"] is False
+    assert "non-finite" in resp["error"]
+
+
+def test_scan_cache_invalidates_on_stat_change(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import os
+
+    from boreal.plots import serve
+
+    f = tmp_path / "mutable.std"
+    f.write_bytes(b"first")
+    calls = []
+    monkeypatch.setattr(serve.bio, "scan", lambda p: (calls.append(p), SimpleNamespace(rows=[]))[1])
+    serve._scan_cache.clear()
+
+    serve._get_scan(str(f))
+    serve._get_scan(str(f))
+    assert len(calls) == 1
+
+    f.write_bytes(b"second-longer")
+    os.utime(f, ns=(f.stat().st_atime_ns, f.stat().st_mtime_ns + 1_000_000))
+    serve._get_scan(str(f))
+    assert len(calls) == 2

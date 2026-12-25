@@ -87,7 +87,10 @@ boreal-plots = { path = ".", editable = true }
 pytest = ">=8.0"
 matplotlib = ">=3.8"
 cartopy = "*"
-aether = ">=2026.10.4"
+aether = ">=2026.12.4"
+boreal-colormaps = ">=2026.11.3"
+boreal-io = ">=2026.12.10"
+max = "==26.8.0.dev2026111105"
 polars = "*"
 pyarrow = "*"
 # HoloViz stack — soft-align Snow Explorer lock (panel 1.9 / hv 1.23 / gv 1.15 / bokeh <3.10)
@@ -101,9 +104,6 @@ param = "*"
 
 [tool.pixi.feature.dev.pypi-dependencies]
 ruff = ">=0.16.2,<0.17"
-# Sibling checkout (CI clones it next to the project; local: keep ../boreal-colormaps).
-boreal-colormaps = { path = "../boreal-colormaps", editable = true }
-boreal-io = { path = "../boreal-io", editable = true }
 
 [tool.pixi.feature.packaging.dependencies]
 hatch = "*"
@@ -135,9 +135,6 @@ generate-recipe = "python scripts/generate_recipe.py"
 conda-build = "bash scripts/conda/build.sh"
 conda-test = "bash scripts/conda/test_package.sh"
 test-publish = "bash scripts/conda/test_publish.sh"
-publish = "bash scripts/conda/publish.sh"
-publish-ssh = "bash scripts/conda/publish_ssh.sh"
-publish-fortiers = "bash scripts/conda/upload_fortiers.sh"
 index-channel = "bash scripts/conda/index_channel.sh"
 reindex-channel = "bash scripts/conda/reindex_channel.sh"
 

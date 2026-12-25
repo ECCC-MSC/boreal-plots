@@ -5,6 +5,7 @@ inspiration/
 # Pixi / Python
 .pixi/
 .pixi-home/
+.cache/
 __pycache__/
 *.py[cod]
 *$py.class

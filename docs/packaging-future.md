@@ -13,7 +13,7 @@ CalVer, conda publish to internal conda + fortiers. Pure Python **noarch** — *
 |--------|-------------|
 | No-Mojo pixi / optional mpl+hv / noarch | [boreal-colormaps](the project repository |
 | CalVer + hatch-vcs + CI lint/test | [boreal-stat](the project repository |
-| Channels | internal conda-cmc prod, fortiers, conda-forge |
+| Channels | internal conda conda-cmc prod, fortiers, conda-forge |
 
 ## Project metadata
 

@@ -7,6 +7,7 @@ import base64
 import contextlib
 import io
 import json
+import os
 import sys
 import time
 from collections import OrderedDict
@@ -31,7 +32,7 @@ from boreal.plots import __version__
 
 _CACHE_MAX = 8
 _COORD_CACHE_MAX = 16
-_scan_cache: OrderedDict[str, Any] = OrderedDict()
+_scan_cache: OrderedDict[tuple[str, int, int], Any] = OrderedDict()
 _coord_cache: OrderedDict[tuple[Any, ...], tuple[np.ndarray, np.ndarray, bool]] = OrderedDict()
 
 _META_NOMVARS = frozenset({">>", "^^", "^>", "HY", "!!", "!!SF", "LA", "LO"})
@@ -48,12 +49,18 @@ _CURATED_CMAPS = [
 ]
 
 
+def _file_sig(path: str) -> tuple[str, int, int]:
+    st = os.stat(path)
+    return (os.path.abspath(path), int(st.st_mtime_ns), int(st.st_size))
+
+
 def _get_scan(path: str) -> Any:
-    if path in _scan_cache:
-        _scan_cache.move_to_end(path)
-        return _scan_cache[path]
+    key = _file_sig(path)
+    if key in _scan_cache:
+        _scan_cache.move_to_end(key)
+        return _scan_cache[key]
     idx = bio.scan(path)
-    _scan_cache[path] = idx
+    _scan_cache[key] = idx
     if len(_scan_cache) > _CACHE_MAX:
         _scan_cache.popitem(last=False)
     return idx
@@ -116,8 +123,17 @@ def _find_row_index(idx: Any, req: dict[str, Any]) -> int:
     raise KeyError(f"Record {nomvar!r} not found in {req.get('path')}")
 
 
+def _to_float_array(arr: np.ndarray) -> np.ndarray:
+    data = np.asarray(arr)
+    if np.iscomplexobj(data):
+        return np.abs(data).astype(np.float64, copy=False)
+    if data.dtype.kind not in ("b", "i", "u", "f"):
+        raise ValueError(f"Non-numeric record dtype {data.dtype!r} cannot be plotted")
+    return np.asarray(data, dtype=np.float64)
+
+
 def _compute_stats(arr: np.ndarray) -> dict[str, Any]:
-    data = np.asarray(arr, dtype=np.float64)
+    data = _to_float_array(arr)
     total = data.size
     if total == 0:
         return {"min": None, "max": None, "mean": None, "nan_pct": 100.0}
@@ -163,13 +179,22 @@ def _clamp_dims(req: dict[str, Any]) -> tuple[int, int]:
     return max(200, min(2400, w)), max(150, min(1600, h))
 
 
-def _make_snippet(path: str, nomvar: str, cmap: str | None) -> str:
+def _make_snippet(
+    path: str,
+    nomvar: str,
+    cmap: str | None,
+    *,
+    ip1: Any = None,
+    ip2: Any = None,
+    mode: str = "map",
+) -> str:
     cmap_arg = f", cmap={cmap!r}" if cmap and cmap != "auto" else ""
+    sel_note = f"  # mode={mode}, ip1={ip1}, ip2={ip2}"
     return (
         "import boreal.io as bio, boreal.plots as bp\n"
         f"ds_list = bio.open_fst({path!r}, chunks=False)\n"
         "ds = ds_list[0]\n"
-        f"fig = bp.quick_map(ds, var={nomvar!r}{cmap_arg})"
+        f"fig = bp.quick_map(ds, var={nomvar!r}{cmap_arg}){sel_note}"
     )
 
 
@@ -184,11 +209,12 @@ def _render_fast(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[s
     if arr.ndim != 2 or arr.shape[0] <= 1 or arr.shape[1] <= 1:
         raise ValueError(f"Record {nomvar} is {tuple(arr.shape)} (1D/descriptor), not a 2D plottable field")
 
+    data = _to_float_array(arr)
     cmap_req = req.get("cmap")
     mpl_cmap, mpl_norm, cmap_name = _resolve_fast_cmap(nomvar, cmap_req)
-    stats = _compute_stats(arr)
+    stats = _compute_stats(data)
 
-    ratio = arr.shape[0] / arr.shape[1]
+    ratio = data.shape[0] / data.shape[1]
     aspect = "equal" if 0.35 <= ratio <= 3.0 else "auto"
 
     dpi = 100.0
@@ -197,7 +223,7 @@ def _render_fast(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[s
     ax = fig.add_subplot(111)
     ax.set_facecolor("#11151c")
     im = ax.imshow(
-        arr.T,
+        data.T,
         origin="lower",
         aspect=aspect,
         cmap=mpl_cmap,
@@ -226,13 +252,14 @@ def _render_fast(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[s
         "cmap": cmap_name,
         "shape": [int(arr.shape[0]), int(arr.shape[1])],
         "stats": stats,
-        "snippet": _make_snippet(path, nomvar, cmap_req),
+        "snippet": _make_snippet(path, nomvar, cmap_req, ip1=ip1, ip2=ip2, mode="fast"),
         "png_b64": base64.b64encode(buf.getvalue()).decode("ascii"),
     }
 
 
 def _get_coords(path: str, row: dict[str, Any], idx: Any) -> tuple[np.ndarray, np.ndarray, bool]:
     """Return ``(lon, lat, is_1d_rectilinear)`` for ``row``'s grid, cached."""
+    sig = _file_sig(path)
     grtyp = str(row.get("grtyp") or "").strip().upper()
     ni = int(row.get("ni") or 0)
     nj = int(row.get("nj") or 0)
@@ -240,7 +267,7 @@ def _get_coords(path: str, row: dict[str, Any], idx: Any) -> tuple[np.ndarray, n
     ig2 = int(row.get("ig2") or 0)
     ig3 = int(row.get("ig3") or 0)
     ig4 = int(row.get("ig4") or 0)
-    key = (path, grtyp, ni, nj, ig1, ig2, ig3, ig4)
+    key = (sig, grtyp, ni, nj, ig1, ig2, ig3, ig4)
 
     if key in _coord_cache:
         _coord_cache.move_to_end(key)
@@ -302,6 +329,23 @@ def _transform_to_proj(proj: Any, lon: np.ndarray, lat: np.ndarray) -> tuple[np.
     return pts[:, 0].reshape(lon_c.shape), pts[:, 1].reshape(lat_c.shape)
 
 
+def _mask_coord_seams(lon: np.ndarray, lat: np.ndarray, data: np.ndarray, *, jump_deg: float = 180.0) -> np.ndarray:
+    """Mask cells spanning dateline/Yin-Yang seam jumps along axis=0 and axis=1."""
+    d = data.copy()
+    if lon.ndim == 2 and d.shape == lon.shape:
+        if lon.shape[1] >= 2:
+            jump1 = (np.abs(np.diff(lon, axis=1)) > jump_deg) | (np.abs(np.diff(lat, axis=1)) > jump_deg / 2.0)
+            if np.any(jump1):
+                d[:, :-1] = np.where(jump1, np.nan, d[:, :-1])
+                d[:, 1:] = np.where(jump1, np.nan, d[:, 1:])
+        if lon.shape[0] >= 2:
+            jump0 = (np.abs(np.diff(lon, axis=0)) > jump_deg) | (np.abs(np.diff(lat, axis=0)) > jump_deg / 2.0)
+            if np.any(jump0):
+                d[:-1, :] = np.where(jump0, np.nan, d[:-1, :])
+                d[1:, :] = np.where(jump0, np.nan, d[1:, :])
+    return d
+
+
 def _render_map(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[str, Any]:
     idx = _get_scan(path)
     row_i = _find_row_index(idx, req)
@@ -314,22 +358,30 @@ def _render_map(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[st
     if arr.ndim != 2 or arr.shape[0] <= 1 or arr.shape[1] <= 1:
         raise ValueError(f"Record {nomvar} is {tuple(arr.shape)} (1D/descriptor), not a 2D plottable field")
 
+    data_raw = _to_float_array(arr)
     try:
         lon, lat, is_1d = _get_coords(path, row, idx)
     except Exception as exc:
         raise RuntimeError(f"Map mode unavailable for {nomvar} ({exc}); press m for Fast mode") from exc
 
-    data = np.asarray(arr.T, dtype=np.float64)
+    if not np.all(np.isfinite(lon)) or not np.all(np.isfinite(lat)):
+        raise RuntimeError(f"Map mode unavailable for {nomvar} (non-finite coordinates); press m for Fast mode")
+
+    data = data_raw.T
     cmap_req = req.get("cmap")
     mpl_cmap, mpl_norm, cmap_name = _resolve_fast_cmap(nomvar, cmap_req)
-    stats = _compute_stats(arr)
+    stats = _compute_stats(data_raw)
 
     plate = ccrs.PlateCarree()
     if grtyp == "N":
         proj = ccrs.NorthPolarStereo(central_longitude=_circular_mean_lon(lon))
     elif grtyp == "S":
         proj = ccrs.SouthPolarStereo(central_longitude=_circular_mean_lon(lon))
-    elif not is_1d and lon.ndim == 2 and np.any(np.abs(np.diff(lon, axis=1)) > 90.0):
+    elif (
+        not is_1d
+        and lon.ndim == 2
+        and (np.any(np.abs(np.diff(lon, axis=1)) > 90.0) or np.any(np.abs(np.diff(lon, axis=0)) > 90.0))
+    ):
         proj = ccrs.PlateCarree(central_longitude=_circular_mean_lon(lon))
     else:
         proj = plate
@@ -358,6 +410,11 @@ def _render_map(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[st
         if y.size >= 2 and y[0] > y[-1]:
             y = y[::-1]
             d = d[::-1, :]
+        lon_min, lon_max = float(np.nanmin(x)), float(np.nanmax(x))
+        lat_min, lat_max = float(np.nanmin(y)), float(np.nanmax(y))
+        if not np.isfinite([lon_min, lon_max, lat_min, lat_max]).all():
+            plt.close(fig)
+            raise RuntimeError(f"Map mode unavailable for {nomvar} (degenerate coordinates)")
         pcm = ax.pcolormesh(
             x,
             y,
@@ -368,8 +425,6 @@ def _render_map(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[st
             norm=mpl_norm,
             zorder=2,
         )
-        lon_min, lon_max = float(np.nanmin(x)), float(np.nanmax(x))
-        lat_min, lat_max = float(np.nanmin(y)), float(np.nanmax(y))
         if (lon_max - lon_min) >= 355.0 and (lat_max - lat_min) >= 170.0:
             ax.set_global()
         else:
@@ -386,12 +441,10 @@ def _render_map(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[st
             )
     elif proj is not plate:
         x, y = _transform_to_proj(proj, lon, lat)
-        d = data.copy()
-        if isinstance(proj, ccrs.PlateCarree) and x.shape[1] >= 2:
-            wrap_jump = np.abs(np.diff(x, axis=1)) > 180.0
-            if np.any(wrap_jump):
-                d[:, :-1] = np.where(wrap_jump, np.nan, d[:, :-1])
-                d[:, 1:] = np.where(wrap_jump, np.nan, d[:, 1:])
+        if not np.any(np.isfinite(x)) or not np.any(np.isfinite(y)):
+            plt.close(fig)
+            raise RuntimeError(f"Map mode unavailable for {nomvar} (projected coords non-finite)")
+        d = _mask_coord_seams(x, y, data) if isinstance(proj, ccrs.PlateCarree) else data
         pcm = ax.pcolormesh(
             x,
             y,
@@ -403,22 +456,29 @@ def _render_map(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[st
         )
         xmin, xmax = float(np.nanmin(x)), float(np.nanmax(x))
         ymin, ymax = float(np.nanmin(y)), float(np.nanmax(y))
+        if not np.isfinite([xmin, xmax, ymin, ymax]).all() or xmax <= xmin or ymax <= ymin:
+            plt.close(fig)
+            raise RuntimeError(f"Map mode unavailable for {nomvar} (degenerate projected extent)")
         dx = max((xmax - xmin) * 0.03, 1e-3)
         dy = max((ymax - ymin) * 0.03, 1e-3)
         ax.set_extent([xmin - dx, xmax + dx, ymin - dy, ymax + dy], crs=proj)
     else:
+        d = _mask_coord_seams(lon, lat, data)
+        lon_min, lon_max = float(np.nanmin(lon)), float(np.nanmax(lon))
+        lat_min, lat_max = float(np.nanmin(lat)), float(np.nanmax(lat))
+        if not np.isfinite([lon_min, lon_max, lat_min, lat_max]).all():
+            plt.close(fig)
+            raise RuntimeError(f"Map mode unavailable for {nomvar} (degenerate coordinates)")
         pcm = ax.pcolormesh(
             lon,
             lat,
-            np.ma.masked_invalid(data),
+            np.ma.masked_invalid(d),
             transform=plate,
             shading="nearest",
             cmap=mpl_cmap,
             norm=mpl_norm,
             zorder=2,
         )
-        lon_min, lon_max = float(np.nanmin(lon)), float(np.nanmax(lon))
-        lat_min, lat_max = float(np.nanmin(lat)), float(np.nanmax(lat))
         dx = max((lon_max - lon_min) * 0.03, 0.5)
         dy = max((lat_max - lat_min) * 0.03, 0.5)
         ax.set_extent(
@@ -457,7 +517,7 @@ def _render_map(req: dict[str, Any], path: str, w_px: int, h_px: int) -> dict[st
         "cmap": cmap_name,
         "shape": [int(arr.shape[0]), int(arr.shape[1])],
         "stats": stats,
-        "snippet": _make_snippet(path, nomvar, cmap_req),
+        "snippet": _make_snippet(path, nomvar, cmap_req, ip1=ip1, ip2=ip2, mode="map"),
         "png_b64": base64.b64encode(buf.getvalue()).decode("ascii"),
     }
 

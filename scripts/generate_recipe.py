@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import os
 import re
 import subprocess
 import sys
@@ -29,13 +30,21 @@ with open(PYPROJECT_PATH, "rb") as f:
 project_data = pyproject_data["project"]
 pixi_data = pyproject_data["tool"]["pixi"]
 
-result = subprocess.run(
-    [sys.executable, "-m", "hatch", "version"],
-    capture_output=True,
-    text=True,
-    check=True,
-)
-version = result.stdout.strip()
+pretend = (
+    os.environ.get("HATCH_VCS_PRETEND_VERSION") or os.environ.get("SETUPTOOLS_SCM_PRETEND_VERSION") or ""
+).strip()
+if pretend:
+    version = pretend
+else:
+    result = subprocess.run(
+        [sys.executable, "-m", "hatch", "version"],
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    version = result.stdout.strip()
+# Conda versions must not contain PEP 440 local (+g...) segments.
+version = version.split("+", 1)[0]
 
 
 def conda_build_number(version_str: str) -> int:

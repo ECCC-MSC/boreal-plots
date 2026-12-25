@@ -30,11 +30,9 @@ for py in ${CMC_VIZ_PYTHON_VERSIONS}; do
   echo "=== Python ${py} (pixi) ==="
   work=$(pixi_conda_test_workdir "${py}")
 
-  # Unit tests need the mpl + HoloViz stacks and suite siblings (not package run-deps).
-  # boreal.colormaps is not on prod yet — clone sibling and pip-install after pixi solve.
+  # Unit tests need the mpl + HoloViz stacks and published boreal siblings.
   write_pixi_conda_test_manifest "${work}" "${py}" \
     'pytest = "*"' \
-    'pip = "*"' \
     'matplotlib = ">=3.8"' \
     'cartopy = "*"' \
     'polars = "*"' \
@@ -44,31 +42,14 @@ for py in ${CMC_VIZ_PYTHON_VERSIONS}; do
     'geoviews = ">=1.15,<1.16"' \
     'bokeh = ">=3.7,<3.10"' \
     'panel = ">=1.9,<1.10"' \
-    'aether = "*"' \
-    'max = "==26.7.0.dev2026100406"' \
+    'boreal-colormaps = ">=2026.11.3"' \
+    'boreal-io = ">=2026.12.10"' \
+    'aether = ">=2026.12.4"' \
+    'max = "==26.8.0.dev2026111105"' \
     "$(pixi_conda_test_pkg_dep "${py}")"
 
   if ! pixi_conda_test_install "${work}"; then
     log_fail "pixi install python=${py}"
-    pixi_conda_test_cleanup "${work}"
-    continue
-  fi
-
-  SIB="${ROOT}/../boreal-colormaps"
-  if [[ ! -f "${SIB}/pyproject.toml" ]]; then
-    rm -rf "${SIB}"
-    if [ -n "${CMC_COLORMAPS_GIT_URL:-}" ]; then git clone --depth 1 "${CMC_COLORMAPS_GIT_URL}" "${SIB}"
-      elif [ -d ../cmc-colormaps ]; then ln -sfn "$(cd ../cmc-colormaps && pwd)" "${SIB}"
-      elif [ -d ../boreal-colormaps ]; then ln -sfn "$(cd ../boreal-colormaps && pwd)" "${SIB}"
-      else echo "set CMC_COLORMAPS_GIT_URL or sibling checkout" >&2; exit 1; fi
-  fi
-  if ! pixi_conda_test_run "${work}" python -m pip install -e "${SIB}"; then
-    log_fail "pip install boreal-colormaps sibling py${py}"
-    pixi_conda_test_cleanup "${work}"
-    continue
-  fi
-  if ! pixi_conda_test_run "${work}" python -m pip install -e "${ROOT}/../boreal-io"; then
-    log_fail "pip install boreal-io py${py}"
     pixi_conda_test_cleanup "${work}"
     continue
   fi

@@ -70,18 +70,44 @@ setup_from_channel() {
 
   write_pixi_conda_test_manifest "${work}" "${PY}" \
     'pytest = "*"' \
+    'matplotlib = ">=3.8"' \
+    'cartopy = "*"' \
+    'polars = "*"' \
+    'pyarrow = "*"' \
+    'holoviews = ">=1.23,<1.24"' \
+    'hvplot = ">=0.12,<0.13"' \
+    'geoviews = ">=1.15,<1.16"' \
+    'bokeh = ">=3.7,<3.10"' \
+    'panel = ">=1.9,<1.10"' \
+    'boreal-colormaps = ">=2026.11.3"' \
+    'boreal-io = ">=2026.12.10"' \
+    'aether = ">=2026.12.4"' \
+    'max = "==26.8.0.dev2026111105"' \
     "$(pixi_conda_test_pkg_dep "${PY}")"
 
   if [[ "${label}" == "prod" ]]; then
     cat > "${work}/pixi.toml" <<EOF
 [workspace]
-channels = ["file://${channel_root}", "fortiers", "conda-forge"]
+channels = ["file://${channel_root}", "https://conda.modular.com/max-nightly", "fortiers", "conda-forge"]
 platforms = ["linux-64"]
 channel-priority = "disabled"
 
 [dependencies]
 python = "${PY}.*"
 pytest = "*"
+matplotlib = ">=3.8"
+cartopy = "*"
+polars = "*"
+pyarrow = "*"
+holoviews = ">=1.23,<1.24"
+hvplot = ">=0.12,<0.13"
+geoviews = ">=1.15,<1.16"
+bokeh = ">=3.7,<3.10"
+panel = ">=1.9,<1.10"
+boreal-colormaps = ">=2026.11.3"
+boreal-io = ">=2026.12.10"
+aether = ">=2026.12.4"
+max = "==26.8.0.dev2026111105"
 $(pixi_conda_test_pkg_dep "${PY}")
 EOF
     echo "  pixi manifest: ${work}/pixi.toml"
